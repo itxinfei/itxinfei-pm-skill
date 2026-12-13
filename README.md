@@ -345,6 +345,10 @@ MIT License · itxinfei（心飞为你飞）
 
 </div>
 
+## License
+
+本项目基于 MIT 开源协议发布，详见 [LICENSE](LICENSE)。
+
 ## 联系
 
 技术问题、bug 反馈、合作与闭源商用授权，都可以直接找我：
