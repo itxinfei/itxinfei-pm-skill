@@ -3,13 +3,13 @@
 # 用法：irm https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.ps1 | iex
 
 $ErrorActionPreference = 'Stop'
-$skillName = 'pm-ai-skill'
+$skillName = 'itxinfei-pm-skill'
 
 Write-Host "=== PM-AI-Skill 一键安装 ===" -ForegroundColor Cyan
 Write-Host ""
 
-$tmpZip = Join-Path $env:TEMP "pm-ai-skill-main.zip"
-$tmpDir = Join-Path $env:TEMP "pm-ai-skill-extract"
+$tmpZip = Join-Path $env:TEMP "itxinfei-pm-skill-main.zip"
+$tmpDir = Join-Path $env:TEMP "itxinfei-pm-skill-extract"
 if (Test-Path -LiteralPath $tmpDir) { Remove-Item -LiteralPath $tmpDir -Recurse -Force }
 
 # 1. 下载。Gitee 的 archive 链接有时返回网页不是 zip，所以下回来要验一下文件头
@@ -145,4 +145,4 @@ Write-Host ""
 Write-Host "[4/4] 安装完成" -ForegroundColor Cyan
 Write-Host ""
 Write-Host "重启工具后直接说：用 RICE 模型评估一下这些需求"
-Write-Host "想用 HTML 报告模板和命令行，装 npm 版：npm i -g @itxinfei/pm-ai-skill"
+Write-Host "想用 HTML 报告模板和命令行，装 npm 版：npm i -g itxinfei-pm-skill"

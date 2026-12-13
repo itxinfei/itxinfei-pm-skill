@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "description": "行为回归用例。每条描述一个输入和期望的行为特征。checks 是人工判据，auto 是可机检规则；auto 覆盖不到的仍要人看。",
-  "how_to_run": "自动评分：pm-ai-skill score <case-id> <输出文件> 或 pm-ai-skill score all <目录>。人工回归见 evals/README.md。",
+  "how_to_run": "自动评分：itxinfei-pm-skill score <case-id> <输出文件> 或 itxinfei-pm-skill score all <目录>。人工回归见 evals/README.md。",
   "rule_types": {
     "has": "必须出现的字符串",
     "hasAny": "至少出现其中一个",

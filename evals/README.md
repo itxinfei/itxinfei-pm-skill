@@ -9,8 +9,8 @@
 ## 怎么跑
 
 ```bash
-pm-ai-skill eval            # 列出 27 条
-pm-ai-skill eval route-001  # 看单条全文
+itxinfei-pm-skill eval            # 列出 27 条
+itxinfei-pm-skill eval route-001  # 看单条全文
 ```
 
 人工回归三步：
@@ -24,9 +24,9 @@ pm-ai-skill eval route-001  # 看单条全文
 `checks` 是给人看的判据，`auto` 是同一批判据的可机检版本。把回答存成 `<case-id>.md` 后：
 
 ```bash
-pm-ai-skill score chain-001 chain-001.md   # 一条，逐项给证据
-pm-ai-skill score all ./answers            # 整目录，出通过率
-pm-ai-skill score all ./answers --json     # 出 JSON，两版对比
+itxinfei-pm-skill score chain-001 chain-001.md   # 一条，逐项给证据
+itxinfei-pm-skill score all ./answers            # 整目录，出通过率
+itxinfei-pm-skill score all ./answers --json     # 出 JSON，两版对比
 ```
 
 规则类型只有七种（`has` / `hasAny` / `not` / `first` / `maxChars` / `minChars` / `maxCount`），写在 `cases.json` 的 `auto` 字段。改完跑 `node scripts/check.js`：它会编译每条正则，并拿一坨套话试一遍，规则太松的用例会被拦下。

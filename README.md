@@ -1,6 +1,6 @@
 <div align="center">
 
-# pm-ai-skill
+# itxinfei-pm-skill
 
 产品经理干活用的 AI 助手 · 76 个模块 · 13 种工具 · 中文
 
@@ -10,11 +10,11 @@
 
 手上有材料就直接给。它先读再问，不从头盘问；读完给产出打分，能发还是得补哪两处，一句话说清。
 
-[![npm](https://img.shields.io/npm/v/@itxinfei/pm-ai-skill.svg?style=flat-square)](https://www.npmjs.com/package/@itxinfei/pm-ai-skill)
-[![Release](https://img.shields.io/github/v/release/itxinfei/pm-ai-skill?style=flat-square&label=Release)](https://github.com/itxinfei/itxinfei-pm-skill/releases)
+[![npm](https://img.shields.io/npm/v/itxinfei-pm-skill.svg?style=flat-square)](https://www.npmjs.com/package/itxinfei-pm-skill)
+[![Release](https://img.shields.io/github/v/release/itxinfei/itxinfei-pm-skill?style=flat-square&label=Release)](https://github.com/itxinfei/itxinfei-pm-skill/releases)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 [![Author](https://img.shields.io/badge/Author-itxinfei%20%E5%BF%83%E9%A3%9E%E4%B8%BA%E4%BD%A0%E9%A3%9E-orange.svg?style=flat-square)](https://github.com/itxinfei)
-[![Stars](https://img.shields.io/github/stars/itxinfei/pm-ai-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/itxinfei-pm-skill/stargazers)
+[![Stars](https://img.shields.io/github/stars/itxinfei/itxinfei-pm-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/itxinfei-pm-skill/stargazers)
 
 [Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [发行版](https://github.com/itxinfei/itxinfei-pm-skill/releases) · [能力清单](docs/capability.md) · [提示词库](docs/prompt-reference.md) · [工作流](docs/workflow-guide.md) · [FAQ](docs/faq.md)
 
@@ -103,13 +103,13 @@ GitHub 上几个热门的 PM skill，盘点在 [docs/awesome-pm-skills.md](docs/
 ## 安装
 
 ```bash
-npm i -g @itxinfei/pm-ai-skill && pm-ai-skill install
+npm i -g itxinfei-pm-skill && itxinfei-pm-skill install
 ```
 
 不想全局装，用 npx 跑一次：
 
 ```bash
-npx @itxinfei/pm-ai-skill install
+npx itxinfei-pm-skill install
 ```
 
 装不上，换一种：
@@ -132,10 +132,10 @@ npx @itxinfei/pm-ai-skill install
 装完跑一次，确认装的是最新版：
 
 ```bash
-pm-ai-skill status
+itxinfei-pm-skill status
 ```
 
-每个位置都显示 `1.2.7 最新` 才算装对。看到 `1.0.1 → 1.2.7 要更新`，说明你机器上还是旧 prompt，AI 拿到的能力比文档少一大截——**旧版不会自动更新**，再跑一次 `install`。覆盖前旧版会备份到 `~/.pm-ai-skill-backup/1.0.1/`，装坏了能退回去。
+每个位置都显示 `1.2.7 最新` 才算装对。看到 `1.0.1 → 1.2.7 要更新`，说明你机器上还是旧 prompt，AI 拿到的能力比文档少一大截——**旧版不会自动更新**，再跑一次 `install`。覆盖前旧版会备份到 `~/.itxinfei-pm-skill-backup/1.0.1/`，装坏了能退回去。
 
 装完不只是提示词。模板、样例、文档、HTML 报告都在同一个目录下（`templates/`、`examples/`、`docs/`、`assets/`），AI 要取模板时直接读原件，不会照着记忆默写一遍。
 
@@ -235,18 +235,18 @@ pm-ai-skill status
 
 | 命令 | 干什么 |
 |---|---|
-| `pm-ai-skill status` | 看每个工具里装的是哪一版。旧版会标 `1.0.1 → 1.2.7 要更新` |
-| `pm-ai-skill install` | 装到本机检测到的所有 AI 工具。覆盖前把旧版备份到 `~/.pm-ai-skill-backup/` |
-| `pm-ai-skill template prd` | 取模板（14 个） |
-| `pm-ai-skill example grade` | 看样例（15 份，看"做成什么样算合格"） |
-| `pm-ai-skill doc prompt` | 查文档（能力 / 提示词 / 工作流 / FAQ / 工具 / 盘点 / 交付 / 链路 / 打分） |
-| `pm-ai-skill flow "一句话需求"` | 一次出三份：需求体检卡、PRD 骨架、飞书导入稿 |
-| `pm-ai-skill deliver feishu 你的.md` | 转成飞书能直接导入的稿子，并把会变形的表格、跳级标题、三层列表挑出来 |
-| `pm-ai-skill score all 输出目录` | 27 条用例打分，同一批输出跑两次分数一样 |
-| `pm-ai-skill asset report` | 导 HTML（report / review / grade） |
-| `pm-ai-skill eval` | 看 27 条行为回归用例，带 id 看单条 |
-| `pm-ai-skill manifest` | 导机器可读清单，给脚本和自己的小工具用 |
-| `pm-ai-skill info` | 看版本和装了哪些工具 |
+| `itxinfei-pm-skill status` | 看每个工具里装的是哪一版。旧版会标 `1.0.1 → 1.2.7 要更新` |
+| `itxinfei-pm-skill install` | 装到本机检测到的所有 AI 工具。覆盖前把旧版备份到 `~/.itxinfei-pm-skill-backup/` |
+| `itxinfei-pm-skill template prd` | 取模板（14 个） |
+| `itxinfei-pm-skill example grade` | 看样例（15 份，看"做成什么样算合格"） |
+| `itxinfei-pm-skill doc prompt` | 查文档（能力 / 提示词 / 工作流 / FAQ / 工具 / 盘点 / 交付 / 链路 / 打分） |
+| `itxinfei-pm-skill flow "一句话需求"` | 一次出三份：需求体检卡、PRD 骨架、飞书导入稿 |
+| `itxinfei-pm-skill deliver feishu 你的.md` | 转成飞书能直接导入的稿子，并把会变形的表格、跳级标题、三层列表挑出来 |
+| `itxinfei-pm-skill score all 输出目录` | 27 条用例打分，同一批输出跑两次分数一样 |
+| `itxinfei-pm-skill asset report` | 导 HTML（report / review / grade） |
+| `itxinfei-pm-skill eval` | 看 27 条行为回归用例，带 id 看单条 |
+| `itxinfei-pm-skill manifest` | 导机器可读清单，给脚本和自己的小工具用 |
+| `itxinfei-pm-skill info` | 看版本和装了哪些工具 |
 
 平时不用记命令，说人话就行：
 

@@ -14,7 +14,7 @@
 
 **npm 包**
 
-确认包名是 `@itxinfei/pm-ai-skill`。有个同名旧包 `pm-ai-skill` 已经废弃，不要装那个。
+确认包名是 `itxinfei-pm-skill`。有个同名旧包 `itxinfei-pm-skill` 已经废弃，不要装那个。
 
 **AI 工具的权限**
 

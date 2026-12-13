@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>pm-ai-skill · 产品经理干活用的 AI 助手</title>
-<meta name="description" content="pm-ai-skill：76 个模块装进一个 skill，装一次，13 个 AI 工具都能用。先分诊再接活，六视角评审，给产出打分。中文原生，MIT 许可。">
+<title>itxinfei-pm-skill · 产品经理干活用的 AI 助手</title>
+<meta name="description" content="itxinfei-pm-skill：76 个模块装进一个 skill，装一次，13 个 AI 工具都能用。先分诊再接活，六视角评审，给产出打分。中文原生，MIT 许可。">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="nav">
   <div class="container nav-inner">
-    <div class="nav-logo">pm-ai-skill <span class="nav-logo-sub">PM AI SKILL</span></div>
+    <div class="nav-logo">itxinfei-pm-skill <span class="nav-logo-sub">PM AI SKILL</span></div>
     <nav class="nav-links">
       <a href="#start">从哪开始</a>
       <a href="#flows">链路</a>
@@ -255,10 +255,10 @@
       <h2>一条命令装上</h2>
       <p>装完不只是提示词：模板、样例、文档、HTML 报告都在同一个目录下，AI 要取模板时直接读原件。</p>
     </div>
-    <pre class="code-block"><code>npm i -g @itxinfei/pm-ai-skill &amp;&amp; pm-ai-skill install
+    <pre class="code-block"><code>npm i -g itxinfei-pm-skill &amp;&amp; itxinfei-pm-skill install
 
 # 不想全局装，用 npx 跑一次
-npx @itxinfei/pm-ai-skill install</code></pre>
+npx itxinfei-pm-skill install</code></pre>
     <div class="table-wrap">
       <table>
         <thead>
@@ -273,7 +273,7 @@ npx @itxinfei/pm-ai-skill install</code></pre>
       </table>
     </div>
     <div class="notice">
-      装完跑 <code>pm-ai-skill status</code>，每个位置都显示最新版本才算装对。<strong>旧版不会自动更新</strong>，要更新再跑一次 <code>install</code>；覆盖前旧版会备份到 <code>~/.pm-ai-skill-backup/</code>，装坏了能退回去。
+      装完跑 <code>itxinfei-pm-skill status</code>，每个位置都显示最新版本才算装对。<strong>旧版不会自动更新</strong>，要更新再跑一次 <code>install</code>；覆盖前旧版会备份到 <code>~/.itxinfei-pm-skill-backup/</code>，装坏了能退回去。
     </div>
   </div>
 </section>
@@ -291,18 +291,18 @@ npx @itxinfei/pm-ai-skill install</code></pre>
           <tr><th>命令</th><th>干什么</th></tr>
         </thead>
         <tbody>
-          <tr><td><code>pm-ai-skill status</code></td><td>看每个工具里装的是哪一版</td></tr>
-          <tr><td><code>pm-ai-skill install</code></td><td>装到本机检测到的所有 AI 工具</td></tr>
-          <tr><td><code>pm-ai-skill template prd</code></td><td>取模板（14 个）</td></tr>
-          <tr><td><code>pm-ai-skill example grade</code></td><td>看样例（15 份）</td></tr>
-          <tr><td><code>pm-ai-skill doc prompt</code></td><td>查文档（能力 / 提示词 / 工作流 / FAQ 等）</td></tr>
-          <tr><td><code>pm-ai-skill flow "一句话需求"</code></td><td>一次出三份：需求体检卡、PRD 骨架、飞书导入稿</td></tr>
-          <tr><td><code>pm-ai-skill deliver feishu 你的.md</code></td><td>转成飞书能直接导入的稿子，并挑出会变形的表格、标题、列表</td></tr>
-          <tr><td><code>pm-ai-skill score all 输出目录</code></td><td>27 条用例打分，同一批输出跑两次分数一样</td></tr>
-          <tr><td><code>pm-ai-skill asset report</code></td><td>导 HTML（report / review / grade）</td></tr>
-          <tr><td><code>pm-ai-skill eval</code></td><td>看 27 条行为回归用例，带 id 看单条</td></tr>
-          <tr><td><code>pm-ai-skill manifest</code></td><td>导机器可读清单，给脚本和自己的小工具用</td></tr>
-          <tr><td><code>pm-ai-skill info</code></td><td>看版本和装了哪些工具</td></tr>
+          <tr><td><code>itxinfei-pm-skill status</code></td><td>看每个工具里装的是哪一版</td></tr>
+          <tr><td><code>itxinfei-pm-skill install</code></td><td>装到本机检测到的所有 AI 工具</td></tr>
+          <tr><td><code>itxinfei-pm-skill template prd</code></td><td>取模板（14 个）</td></tr>
+          <tr><td><code>itxinfei-pm-skill example grade</code></td><td>看样例（15 份）</td></tr>
+          <tr><td><code>itxinfei-pm-skill doc prompt</code></td><td>查文档（能力 / 提示词 / 工作流 / FAQ 等）</td></tr>
+          <tr><td><code>itxinfei-pm-skill flow "一句话需求"</code></td><td>一次出三份：需求体检卡、PRD 骨架、飞书导入稿</td></tr>
+          <tr><td><code>itxinfei-pm-skill deliver feishu 你的.md</code></td><td>转成飞书能直接导入的稿子，并挑出会变形的表格、标题、列表</td></tr>
+          <tr><td><code>itxinfei-pm-skill score all 输出目录</code></td><td>27 条用例打分，同一批输出跑两次分数一样</td></tr>
+          <tr><td><code>itxinfei-pm-skill asset report</code></td><td>导 HTML（report / review / grade）</td></tr>
+          <tr><td><code>itxinfei-pm-skill eval</code></td><td>看 27 条行为回归用例，带 id 看单条</td></tr>
+          <tr><td><code>itxinfei-pm-skill manifest</code></td><td>导机器可读清单，给脚本和自己的小工具用</td></tr>
+          <tr><td><code>itxinfei-pm-skill info</code></td><td>看版本和装了哪些工具</td></tr>
         </tbody>
       </table>
     </div>

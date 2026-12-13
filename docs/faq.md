@@ -4,7 +4,7 @@
 
 **Q：运行 install 说找不到工具目录？**
 
-脚本会自己探测 13 个常见 AI 工具的 skills 目录。一个都没探到的话，会把文件放到 `~/.agents/skills/pm-ai-skill`，同时把路径打印出来。你按打印的路径手动拷到你那个工具配置的 skills 目录就行。
+脚本会自己探测 13 个常见 AI 工具的 skills 目录。一个都没探到的话，会把文件放到 `~/.agents/skills/itxinfei-pm-skill`，同时把路径打印出来。你按打印的路径手动拷到你那个工具配置的 skills 目录就行。
 
 **Q：装完重启工具还是没生效？**
 
@@ -30,7 +30,7 @@ chmod +x install.sh
 
 **Q：Claude Code 里怎么调？**
 
-装在 `~/.claude/skills/pm-ai-skill` 之后，直接说"用 pm-ai-skill 帮我排一下需求优先级"。它读 SKILL.md 的 description 匹配，不需要敲命令。
+装在 `~/.claude/skills/itxinfei-pm-skill` 之后，直接说"用 itxinfei-pm-skill 帮我排一下需求优先级"。它读 SKILL.md 的 description 匹配，不需要敲命令。
 
 **Q：TraeCode CN 能用吗？**
 
@@ -80,8 +80,8 @@ chmod +x install.sh
 
 npm 装的：
 ```bash
-npm update -g @itxinfei/pm-ai-skill
-pm-ai-skill install
+npm update -g itxinfei-pm-skill
+itxinfei-pm-skill install
 ```
 
 git 克隆的：
@@ -100,7 +100,7 @@ node bin/index.js install
 **Q：能导出 zip 离线发给同事吗？**
 
 ```bash
-pm-ai-skill export-zip
+itxinfei-pm-skill export-zip
 ```
 当前目录生成 `pm-all-in-one-skill.zip`，对方解压后跑 install 即可。
 
@@ -111,12 +111,12 @@ MIT 协议，随便用、随便改、随便商用。改了欢迎提 PR，不提�
 **Q：模板和示例在哪？**
 
 ```bash
-pm-ai-skill template          # 列出 14 个模板
-pm-ai-skill example           # 列出 15 个示例
-pm-ai-skill template prd      # 导出 PRD 模板到当前目录
-pm-ai-skill template prd-b2b  # 导出 B 端 PRD 模板（14 章）
-pm-ai-skill template initiation  # 立项报告模板
-pm-ai-skill doc tools         # 查看 PM 工具速查
+itxinfei-pm-skill template          # 列出 14 个模板
+itxinfei-pm-skill example           # 列出 15 个示例
+itxinfei-pm-skill template prd      # 导出 PRD 模板到当前目录
+itxinfei-pm-skill template prd-b2b  # 导出 B 端 PRD 模板（14 章）
+itxinfei-pm-skill template initiation  # 立项报告模板
+itxinfei-pm-skill doc tools         # 查看 PM 工具速查
 ```
 
 ---
@@ -127,6 +127,6 @@ itxinfei（心飞为你飞）。
 
 - GitHub：https://github.com/itxinfei/itxinfei-pm-skill
 - Gitee：https://gitee.com/itxinfei/itxinfei-pm-skill
-- npm：https://www.npmjs.com/package/@itxinfei/pm-ai-skill
+- npm：https://www.npmjs.com/package/itxinfei-pm-skill
 
 有问题提 Issue，别发邮件，看不到。

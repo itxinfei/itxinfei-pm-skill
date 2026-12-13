@@ -16,8 +16,8 @@
 ## 用法
 
 ```bash
-pm-ai-skill deliver feishu 你的PRD.md
-pm-ai-skill deliver feishu 你的PRD.md --doc-version v1.0 --status 草稿 --author 张三
+itxinfei-pm-skill deliver feishu 你的PRD.md
+itxinfei-pm-skill deliver feishu 你的PRD.md --doc-version v1.0 --status 草稿 --author 张三
 ```
 
 输出 `你的PRD-feishu.md`，同时在终端列出必须处理的问题：

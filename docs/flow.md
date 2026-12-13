@@ -3,7 +3,7 @@
 体检 → PRD → 飞书，三个文件一次生成。
 
 ```bash
-pm-ai-skill flow "会员积分体系"
+itxinfei-pm-skill flow "会员积分体系"
 ```
 
 默认放在 `flow-会员积分体系/` 下，也可以 `--out` 指定。C 端小需求加 `--type light`，换轻量模板。

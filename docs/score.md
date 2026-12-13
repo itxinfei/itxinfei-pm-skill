@@ -11,9 +11,9 @@
 3. 打分
 
 ```bash
-pm-ai-skill score chain-001 chain-001.md      # 一条，看逐条证据
-pm-ai-skill score all ./answers                # 整目录批量，出通过率
-pm-ai-skill score all ./answers --json         # 出 JSON，和上一版对比
+itxinfei-pm-skill score chain-001 chain-001.md      # 一条，看逐条证据
+itxinfei-pm-skill score all ./answers                # 整目录批量，出通过率
+itxinfei-pm-skill score all ./answers --json         # 出 JSON，和上一版对比
 ```
 
 批量只扫 `<case-id>.md` 或 `.txt`，没跑到的会单独列出来，不会当成 0 分。
@@ -59,7 +59,7 @@ route-001  3/3  100%  通过
 ## 拿基线当门槛
 
 ```bash
-pm-ai-skill score all ./answers --baseline
+itxinfei-pm-skill score all ./answers --baseline
 ```
 
 不给路径就比仓库里的 `evals/baseline/claude/score.json`。三种情况会让它非零退出：

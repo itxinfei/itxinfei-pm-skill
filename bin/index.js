@@ -103,7 +103,7 @@ const shortenPath = (p) => p.replace(os.homedir(), '~');
 
 // 覆盖前把旧版挪走一份。同一版本只备份一次，别每装一次就堆一层
 function backupInstalled(dest, version) {
-  const root = path.join(os.homedir(), '.pm-ai-skill-backup');
+  const root = path.join(os.homedir(), '.itxinfei-pm-skill-backup');
   const target = path.join(root, version || 'unknown');
   if (fs.existsSync(target)) return null;
   fs.mkdirSync(root, { recursive: true });
@@ -146,7 +146,7 @@ function getAllToolPaths() {
 }
 
 program
-  .name('pm-ai-skill')
+  .name('itxinfei-pm-skill')
   .description('产品经理全链路 AI Skill，支持 13+ AI 工具')
   .version(require('../package.json').version);
 
@@ -160,7 +160,7 @@ program
     for (const t of getToolDefs()) {
       for (const p of t.paths) {
         if (!fs.existsSync(p)) continue;
-        const dest = path.join(p, 'pm-ai-skill');
+        const dest = path.join(p, 'itxinfei-pm-skill');
         if (!fs.existsSync(dest)) {
           rows.push({ tool: t.name, where: shortenPath(dest), state: '没装', kind: 'none' });
           continue;
@@ -181,7 +181,7 @@ program
       }
     }
     if (!rows.length) {
-      console.log('一个工具目录都没找到。先装 AI 工具，或者用 pm-ai-skill export-zip 手动放。');
+      console.log('一个工具目录都没找到。先装 AI 工具，或者用 itxinfei-pm-skill export-zip 手动放。');
       return;
     }
     console.log(`源：${version}，skill 本体 ${countFiles(skillSourceDir)} 个文件 + 模板/文档/示例/报告资源`);
@@ -201,7 +201,7 @@ program
       console.log('旧版不会自动更新——工具里跑的还是旧 prompt，新加的命令它不知道。');
       process.exitCode = 1;
     }
-    console.log('跑 pm-ai-skill install 一次全更新，旧版会先备份到 ~/.pm-ai-skill-backup/。');
+    console.log('跑 itxinfei-pm-skill install 一次全更新，旧版会先备份到 ~/.itxinfei-pm-skill-backup/。');
   });
 
 program
@@ -213,11 +213,11 @@ program
     if (targets.length === 0) {
       // 兜底：装到 .agents/skills 和当前目录
       const fallback = path.join(os.homedir(), '.agents', 'skills');
-      const dest = path.join(fallback, 'pm-ai-skill');
+      const dest = path.join(fallback, 'itxinfei-pm-skill');
       copyDirSync(skillSourceDir, dest);
       copyAssets(dest);
       console.log(`未检测到已安装的工具，已安装到：${dest}`);
-      const local = path.join(process.cwd(), 'pm-ai-skill');
+      const local = path.join(process.cwd(), 'itxinfei-pm-skill');
       const alreadyHere = fs.existsSync(path.join(process.cwd(), 'skill-source', 'system-prompt.md'));
       if (alreadyHere || fs.existsSync(local)) {
         console.log('当前目录里已经是这份内容，不再复制一份。');
@@ -234,7 +234,7 @@ program
     const same = [];
     const errors = [];
     for (const t of targets) {
-      const dest = path.join(t.path, 'pm-ai-skill');
+      const dest = path.join(t.path, 'itxinfei-pm-skill');
       const before = fs.existsSync(dest) ? readSkillMeta(dest) : null;
       let note;
       if (!before) {
@@ -261,7 +261,7 @@ program
       console.log(`  ${t.name.padEnd(14)} ${shortenPath(dest)}  ${note}`);
     }
     const bad = targets.filter((t) => {
-      const dest = path.join(t.path, 'pm-ai-skill');
+      const dest = path.join(t.path, 'itxinfei-pm-skill');
       return countFiles(dest) < countFiles(skillSourceDir);
     });
     for (const t of bad) errors.push(`${t.name}：文件数少于源，可能没复制全`);
@@ -282,7 +282,7 @@ program
   .description('导出 skill zip 包')
   .action(async () => {
     const archiver = require('archiver');
-    const outPath = path.join(process.cwd(), 'pm-ai-skill.zip');
+    const outPath = path.join(process.cwd(), 'itxinfei-pm-skill.zip');
     const output = fs.createWriteStream(outPath);
     const archive = archiver('zip', { zlib: { level: 9 } });
     output.on('close', () => console.log(`导出成功：${outPath}（${archive.pointer()} bytes）`));
@@ -415,7 +415,7 @@ program
     const data = JSON.parse(fs.readFileSync(evalsFile, 'utf8'));
     const cases = data.cases || [];
     if (!id) {
-      console.log(`共 ${cases.length} 条行为回归用例。用法：pm-ai-skill eval <id>`);
+      console.log(`共 ${cases.length} 条行为回归用例。用法：itxinfei-pm-skill eval <id>`);
       const groups = {};
       for (const c of cases) {
         (groups[c.category] = groups[c.category] || []).push(c.id);
@@ -451,12 +451,12 @@ program
   .option('--out <path>', '输出路径')
   .action((target, input, opts) => {
     if (!target || target !== 'feishu') {
-      console.log('目前支持：pm-ai-skill deliver feishu <file.md>');
+      console.log('目前支持：itxinfei-pm-skill deliver feishu <file.md>');
       console.log('它把 Markdown 改成飞书导入能吃的结构：表格列数对齐、标题不跳级、本地图片标出来。');
       return;
     }
     if (!input) {
-      console.log('用法：pm-ai-skill deliver feishu <file.md> [--title 标题] [--version v1.0] [--status 草稿] [--author 你]');
+      console.log('用法：itxinfei-pm-skill deliver feishu <file.md> [--title 标题] [--version v1.0] [--status 草稿] [--author 你]');
       return;
     }
     const { buildDeliver } = require('./feishu');
@@ -516,7 +516,7 @@ program
     console.log('\n接着做：');
     console.log('  1. 把需求发给你装了 skill 的 AI，让它按 01-intake.md 逐条追问，答不上来的留着');
     console.log('  2. 结论写「做」之后，再让它按 02-prd.md 的章节填，填完勾掉进度');
-    console.log('  3. 交出去前重跑一次：pm-ai-skill deliver feishu 02-prd.md');
+    console.log('  3. 交出去前重跑一次：itxinfei-pm-skill deliver feishu 02-prd.md');
   });
 
 program
@@ -532,17 +532,17 @@ program
 
     if (!id) {
       console.log('用法：');
-      console.log('  pm-ai-skill score route-001 我的输出.md   打一条，看逐条证据');
-      console.log('  pm-ai-skill score all 输出目录            批量打，出通过率');
-      console.log('  pm-ai-skill score all 输出目录 --json     出 JSON，和上一版对比');
-      console.log('  pm-ai-skill score all 输出目录 --baseline 和基线比，掉分就非零退出（可挂 CI）');
+      console.log('  itxinfei-pm-skill score route-001 我的输出.md   打一条，看逐条证据');
+      console.log('  itxinfei-pm-skill score all 输出目录            批量打，出通过率');
+      console.log('  itxinfei-pm-skill score all 输出目录 --json     出 JSON，和上一版对比');
+      console.log('  itxinfei-pm-skill score all 输出目录 --baseline 和基线比，掉分就非零退出（可挂 CI）');
       console.log(`\n共 ${data.cases.length} 条用例，机检规则 ${data.cases.reduce((a, c) => a + (c.auto || []).length, 0)} 条。`);
       console.log('先把用例的 input 发给装了 skill 的 AI，把回答存成 <case-id>.md。');
       return;
     }
 
     if (id === 'all') {
-      if (!output) { console.log('批量评分需要给个目录：pm-ai-skill score all <目录>'); return; }
+      if (!output) { console.log('批量评分需要给个目录：itxinfei-pm-skill score all <目录>'); return; }
       let r;
       try { r = scoreDir(output); } catch (e) { console.log(e.message); return; }
 
@@ -581,9 +581,9 @@ program
     }
 
     const c = data.cases.find((x) => x.id === id);
-    if (!c) { console.log(`没有这条用例：${id}。pm-ai-skill eval 可以看全部 id。`); return; }
+    if (!c) { console.log(`没有这条用例：${id}。itxinfei-pm-skill eval 可以看全部 id。`); return; }
     if (!output) {
-      console.log(`用法：pm-ai-skill score ${id} <输出文件>`);
+      console.log(`用法：itxinfei-pm-skill score ${id} <输出文件>`);
       console.log(`把这句话发给装了 skill 的 AI，回答存下来再打分：\n${c.input}`);
       return;
     }

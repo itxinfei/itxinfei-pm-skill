@@ -9,18 +9,18 @@
 一台装了 12 个工具目录的机器上，11 个装的是 1.0.1：prompt 36 KB，没有 `deliver`、没有 `flow`、没有 `score`。文档里写着有，工具里跑的是旧逻辑。旧版不会自动更新，也没任何地方会说这件事——这是「装了没用」的真正原因。
 
 ```bash
-pm-ai-skill status
+itxinfei-pm-skill status
 ```
 
 每个位置一行：`1.2.6 最新`、`1.0.1 → 1.2.6 要更新`、`没装`。有旧版时退出码为 1，能挂进脚本和 CI。顺带查 SKILL.md 的 frontmatter 有没有 name / description——缺了工具会当普通文档读，不加载成 skill。
 
 ### 改：`install` 会告诉你覆盖了什么
 
-原来只打印「已覆盖旧版本」。现在按目录报 `1.0.1 → 1.2.6（旧版备份到 ~/.pm-ai-skill-backup/1.0.1）`，覆盖前把旧版整目录存一份（同一版本只存一次），装完逐个读回 `skill.json` 的版本和文件数，不一致就报错并以非零码退出。复制不报错不等于装对了。
+原来只打印「已覆盖旧版本」。现在按目录报 `1.0.1 → 1.2.6（旧版备份到 ~/.itxinfei-pm-skill-backup/1.0.1）`，覆盖前把旧版整目录存一份（同一版本只存一次），装完逐个读回 `skill.json` 的版本和文件数，不一致就报错并以非零码退出。复制不报错不等于装对了。
 
 ### 加：`score --baseline`，基线当门槛
 
-`pm-ai-skill score all ./answers --baseline` 跟 `evals/baseline/claude/score.json` 比，三种情况非零退出：掉分、规则条数变了、规则指纹对不上。
+`itxinfei-pm-skill score all ./answers --baseline` 跟 `evals/baseline/claude/score.json` 比，三种情况非零退出：掉分、规则条数变了、规则指纹对不上。
 
 比的是 `id + auto` 的哈希，不是分数高低——删掉一条规则能让某条用例从 70% 涨到 100%，只比分永远看不出来。`--tolerance 5` 允许掉 5 个百分点；`--strict` 要求跑全量，CI 用这个。
 
@@ -32,7 +32,7 @@ CI 里挂的是自比（仓库内 27 份答案按当前规则重打），抓「�
 
 产品经理要的不是 `.md`，是能发群里的飞书文档。从 Markdown 到飞书，有四件事不报错但会毁掉结构：表格某行列数少一格（整表塌成一段文字）、标题跳级（目录错位）、列表到第三层（拍平成一级）、本地图片（导入后是空图）。
 
-`pm-ai-skill deliver feishu 你的.md` 做两件事：先把表格按表头列数补齐、补元信息行、缺 h1 时补标题；再把一定会变形的结构挑出来报给你。
+`itxinfei-pm-skill deliver feishu 你的.md` 做两件事：先把表格按表头列数补齐、补元信息行、缺 h1 时补标题；再把一定会变形的结构挑出来报给你。
 
 实测：故意写坏的稿报出 5 处（h1 跳 h4、表格 3 列对 2 列、第 3 层嵌套、第 4 层嵌套、本地图片），外链图不误报。模板正常稿零变形项，导入飞书后 4 张表、14 个二级标题、6 个待办框全在。
 
@@ -41,7 +41,7 @@ CI 里挂的是自比（仓库内 27 份答案按当前规则重打），抓「�
 体检 → PRD → 飞书这条链路，机械部分交给 CLI：
 
 ```bash
-pm-ai-skill flow "会员积分体系"
+itxinfei-pm-skill flow "会员积分体系"
 ```
 
 出 `01-intake.md`（体检卡：六个必答、证据、成本、红线、结论三选一）、`02-prd.md`（PRD 骨架，顶部 15 项填写进度）、`03-prd-feishu.md`（飞书导入稿）。不写内容，只保证结构和命名。体检结论允许是"不做"——这一步就停，省掉后面一整轮白工。
@@ -51,8 +51,8 @@ pm-ai-skill flow "会员积分体系"
 原来这 27 条只有自然语言判据，谁看谁算。现在每条补了 `auto` 规则（共 84 条），七种类型：必须出现、任一出现、不得匹配、首段词、首段正则、字符上下限、出现次数上限。
 
 ```bash
-pm-ai-skill score chain-001 答案.md
-pm-ai-skill score all ./answers --json
+itxinfei-pm-skill score chain-001 答案.md
+itxinfei-pm-skill score all ./answers --json
 ```
 
 同一份输出跑两次分数一样。它不假装全覆盖：机检盖住几项人工判据，输出里就写明"机检覆盖 2/3 项，剩下还得人看"。
@@ -136,7 +136,7 @@ pm-ai-skill score all ./answers --json
 
 ### 改：加了 npx 一行装
 
-不想全局装的人，`npx @itxinfei/pm-ai-skill install` 跑一次。
+不想全局装的人，`npx itxinfei-pm-skill install` 跑一次。
 
 ### 顺带
 
@@ -176,7 +176,7 @@ CLI 和 `install.ps1`、`install.sh` 三处同步。自测：在模拟 home 下�
 
 ### 修：install 会往当前目录塞一份副本
 
-在仓库目录里跑 `pm-ai-skill install`，兜底分支会把 `pm-ai-skill/` 复制到当前目录，把仓库弄脏。现在先判断当前目录是不是已经是这份内容，是就跳过，提示一句"不再复制一份"。
+在仓库目录里跑 `itxinfei-pm-skill install`，兜底分支会把 `itxinfei-pm-skill/` 复制到当前目录，把仓库弄脏。现在先判断当前目录是不是已经是这份内容，是就跳过，提示一句"不再复制一份"。
 
 顺手给覆盖旧版本的地方加了标记：装了已经存在的目录会显示`（已覆盖旧版本）`，不再假装是全新安装。
 
@@ -184,7 +184,7 @@ CLI 和 `install.ps1`、`install.sh` 三处同步。自测：在模拟 home 下�
 
 27 条行为回归用例原来只有一份 JSON，不知道怎么用。
 
-- `pm-ai-skill eval` 按类别列出全部，`pm-ai-skill eval route-001` 看单条
+- `itxinfei-pm-skill eval` 按类别列出全部，`itxinfei-pm-skill eval route-001` 看单条
 - `evals/README.md` 写清怎么跑、怎么判定、接模型批量评测的裁判模板
 - 说明它和 `scripts/check.js` 的分工：check 管结构，这 27 条管行为
 
@@ -210,7 +210,7 @@ CLI 和 `install.ps1`、`install.sh` 三处同步。自测：在模拟 home 下�
 
 `assets/grade.html`：一页纸的评分卡。结论三档带颜色区分，维度分数用点表示，扣分旁边挂原文引用，最后列必须补的几处和可选加分。
 
-`pm-ai-skill asset grade` 导出，双击就能看，能直接打印。
+`itxinfei-pm-skill asset grade` 导出，双击就能看，能直接打印。
 
 ### prompt 里补了导出指引
 
@@ -255,7 +255,7 @@ CLI 的 `example` 命令同步加了 6 个 key。
 
 `skill-source/manifest.json`：76 个模块的 id、分类、标题、一句话定义，加上 10 个大类和 6 条链路。
 
-由 `scripts/gen-manifest.js` 从 system-prompt 生成，改完 prompt 重跑一次就同步。`pm-ai-skill manifest` 可以导出到当前目录，给检索、网站或自己的脚本用。
+由 `scripts/gen-manifest.js` 从 system-prompt 生成，改完 prompt 重跑一次就同步。`itxinfei-pm-skill manifest` 可以导出到当前目录，给检索、网站或自己的脚本用。
 
 `check.js` 加了断言：模块数 76、分类 10、链路 6、编号连续、版本与 skill.json 一致。
 
@@ -290,7 +290,7 @@ system-prompt 加了「多角色评审」一节，六视角（产品 / 研发 / 
 - `report.html`：通用汇报页，结论、关键指标、进度、风险表
 - `review.html`：评审报告页，六视角评分、分级问题、分歧点
 
-CLI 加了 `asset` 命令：`pm-ai-skill asset report` / `asset review`。
+CLI 加了 `asset` 命令：`itxinfei-pm-skill asset report` / `asset review`。
 
 ### 新增：评测用例
 
@@ -375,7 +375,7 @@ system-prompt 末尾加「这些事我做不到」七条，README 和 README_EN 
 - 4 篇文档：能力清单、提示词库、工作流指南、FAQ
 - 支持 13+ AI 工具，一键安装到所有已检测到的工具
 - Windows（PowerShell）和 macOS/Linux（bash）两个安装脚本
-- npm 包：`@itxinfei/pm-ai-skill`
+- npm 包：`itxinfei-pm-skill`
 
 ### 十大能力分类
 

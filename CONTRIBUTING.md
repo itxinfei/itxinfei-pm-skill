@@ -1,4 +1,4 @@
-# Contributing to pm-ai-skill
+# Contributing to itxinfei-pm-skill
 
 Thanks for taking the time to contribute. This project is built by people who actually do product work, and every bit of help is appreciated.
 
@@ -69,7 +69,7 @@ node scripts/release.js --gitee
 node scripts/release.js --all
 ```
 
-The script runs the structure check first, then tags, pushes to both remotes, builds `dist/pm-ai-skill-v<version>.zip`, and creates the Release.
+The script runs the structure check first, then tags, pushes to both remotes, builds `dist/itxinfei-pm-skill-v<version>.zip`, and creates the Release.
 
 Token setup:
 

@@ -5,7 +5,7 @@
 
 set -e
 
-SKILL_NAME="pm-ai-skill"
+SKILL_NAME="itxinfei-pm-skill"
 
 echo "=== PM-AI-Skill 一键安装 ==="
 echo ""
@@ -17,7 +17,7 @@ fi
 
 TMP_DIR=$(mktemp -d)
 trap 'rm -rf "$TMP_DIR"' EXIT
-TMP_ZIP="$TMP_DIR/pm-ai-skill.zip"
+TMP_ZIP="$TMP_DIR/itxinfei-pm-skill.zip"
 
 # 1. 下载。Gitee 的 archive 链接有时返回网页不是 zip，所以下回来先验一遍能不能解压
 echo "[1/4] 下载中..."
@@ -49,7 +49,7 @@ fi
 echo "[2/4] 解压中..."
 unzip -q "$TMP_ZIP" -d "$TMP_DIR"
 
-EXTRACTED_ROOT=$(find "$TMP_DIR" -maxdepth 1 -type d -name "*pm-ai-skill*" | head -1)
+EXTRACTED_ROOT=$(find "$TMP_DIR" -maxdepth 1 -type d -name "*itxinfei-pm-skill*" | head -1)
 SKILL_SOURCE="$EXTRACTED_ROOT/skill-source"
 
 if [ ! -d "$SKILL_SOURCE" ]; then
@@ -136,4 +136,4 @@ echo ""
 echo "[4/4] 安装完成"
 echo ""
 echo "重启工具后直接说：用 RICE 模型评估一下这些需求"
-echo "想用 HTML 报告模板和命令行，装 npm 版：npm i -g @itxinfei/pm-ai-skill"
+echo "想用 HTML 报告模板和命令行，装 npm 版：npm i -g itxinfei-pm-skill"

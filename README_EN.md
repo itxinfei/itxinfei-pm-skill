@@ -1,6 +1,6 @@
 <div align="center">
 
-# pm-ai-skill
+# itxinfei-pm-skill
 
 A working AI assistant for product managers · 76 modules · 13 tools · Chinese-native
 
@@ -10,11 +10,11 @@ Everywhere a PM gets stuck in a year is in here: intake, research, competitors, 
 
 Bring what you already have. It reads before it asks, then grades your output: shippable, or two things to fix first.
 
-[![npm](https://img.shields.io/npm/v/@itxinfei/pm-ai-skill.svg?style=flat-square)](https://www.npmjs.com/package/@itxinfei/pm-ai-skill)
-[![Release](https://img.shields.io/github/v/release/itxinfei/pm-ai-skill?style=flat-square&label=Release)](https://github.com/itxinfei/itxinfei-pm-skill/releases)
+[![npm](https://img.shields.io/npm/v/itxinfei-pm-skill.svg?style=flat-square)](https://www.npmjs.com/package/itxinfei-pm-skill)
+[![Release](https://img.shields.io/github/v/release/itxinfei/itxinfei-pm-skill?style=flat-square&label=Release)](https://github.com/itxinfei/itxinfei-pm-skill/releases)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 [![Author](https://img.shields.io/badge/Author-itxinfei%20%E5%BF%83%E9%A3%9E%E4%B8%BA%E4%BD%A0%E9%A3%9E-orange.svg?style=flat-square)](https://github.com/itxinfei)
-[![Stars](https://img.shields.io/github/stars/itxinfei/pm-ai-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/itxinfei-pm-skill/stargazers)
+[![Stars](https://img.shields.io/github/stars/itxinfei/itxinfei-pm-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/itxinfei-pm-skill/stargazers)
 
 [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [Releases](https://github.com/itxinfei/itxinfei-pm-skill/releases) · [Capabilities](docs/capability.md) · [Prompt library](docs/prompt-reference.md) · [Workflows](docs/workflow-guide.md) · [FAQ](docs/faq.md)
 
@@ -105,13 +105,13 @@ Where it wins, on two things the others skip: **install once and you have all of
 ## Install
 
 ```bash
-npm i -g @itxinfei/pm-ai-skill && pm-ai-skill install
+npm i -g itxinfei-pm-skill && itxinfei-pm-skill install
 ```
 
 No global install? Run it once with npx:
 
 ```bash
-npx @itxinfei/pm-ai-skill install
+npx itxinfei-pm-skill install
 ```
 
 If that does not work, pick another route:
@@ -134,10 +134,10 @@ One config, copied into each tool's directory. Change it once, not thirteen time
 Then check what actually landed:
 
 ```bash
-pm-ai-skill status
+itxinfei-pm-skill status
 ```
 
-Every location should read `1.2.7 up to date`. If you see `1.0.1 → 1.2.7 update needed`, your tools are still running the old prompt and are missing a lot — **old copies are never updated automatically**. Run `install` again. The old version is backed up to `~/.pm-ai-skill-backup/1.0.1/` before being overwritten.
+Every location should read `1.2.7 up to date`. If you see `1.0.1 → 1.2.7 update needed`, your tools are still running the old prompt and are missing a lot — **old copies are never updated automatically**. Run `install` again. The old version is backed up to `~/.itxinfei-pm-skill-backup/1.0.1/` before being overwritten.
 
 The install is not just a prompt file. Templates, samples, docs and HTML reports land in the same directory (`templates/`, `examples/`, `docs/`, `assets/`), so the model reads the real template instead of reciting one from memory.
 
@@ -237,18 +237,18 @@ Better for a weekly update to your boss or a review pack than a Markdown table.
 
 | Command | Does |
 |---|---|
-| `pm-ai-skill status` | Show which version each tool has. Old copies read `1.0.1 → 1.2.7 update needed` |
-| `pm-ai-skill install` | Install into every AI tool detected. The old copy is backed up to `~/.pm-ai-skill-backup/` first |
-| `pm-ai-skill template prd` | Fetch a template (14 available) |
-| `pm-ai-skill example grade` | Read a sample (15 available) |
-| `pm-ai-skill doc prompt` | Read docs (capability / prompt / workflow / FAQ / tools / survey / delivery / flow / scoring) |
-| `pm-ai-skill flow "one-line requirement"` | Three files in one shot: intake card, PRD skeleton, Lark-ready draft |
-| `pm-ai-skill deliver feishu your.md` | Convert to a Lark-importable draft and flag tables, heading jumps and nested lists that would break |
-| `pm-ai-skill score all ./answers` | Score the 27 regression cases; same answers always get the same score |
-| `pm-ai-skill asset report` | Export HTML (report / review / grade) |
-| `pm-ai-skill eval` | List the 27 behavior cases; pass an id for one |
-| `pm-ai-skill manifest` | Export the machine-readable manifest |
-| `pm-ai-skill info` | Show version and installed tools |
+| `itxinfei-pm-skill status` | Show which version each tool has. Old copies read `1.0.1 → 1.2.7 update needed` |
+| `itxinfei-pm-skill install` | Install into every AI tool detected. The old copy is backed up to `~/.itxinfei-pm-skill-backup/` first |
+| `itxinfei-pm-skill template prd` | Fetch a template (14 available) |
+| `itxinfei-pm-skill example grade` | Read a sample (15 available) |
+| `itxinfei-pm-skill doc prompt` | Read docs (capability / prompt / workflow / FAQ / tools / survey / delivery / flow / scoring) |
+| `itxinfei-pm-skill flow "one-line requirement"` | Three files in one shot: intake card, PRD skeleton, Lark-ready draft |
+| `itxinfei-pm-skill deliver feishu your.md` | Convert to a Lark-importable draft and flag tables, heading jumps and nested lists that would break |
+| `itxinfei-pm-skill score all ./answers` | Score the 27 regression cases; same answers always get the same score |
+| `itxinfei-pm-skill asset report` | Export HTML (report / review / grade) |
+| `itxinfei-pm-skill eval` | List the 27 behavior cases; pass an id for one |
+| `itxinfei-pm-skill manifest` | Export the machine-readable manifest |
+| `itxinfei-pm-skill info` | Show version and installed tools |
 
 You rarely need commands. Plain language works:
 

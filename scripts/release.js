@@ -38,7 +38,7 @@ const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'))
 const version = pkg.version;
 const tag = `v${version}`;
 const owner = 'itxinfei';
-const repo = 'pm-ai-skill';
+const repo = 'itxinfei-pm-skill';
 const notesPath = path.join(root, '.github', 'release-notes', `${tag}.md`);
 
 if (!fs.existsSync(notesPath)) {
@@ -88,8 +88,8 @@ if (tagOnly) {
 console.log(`[4/5] 打包`);
 const distDir = path.join(root, 'dist');
 if (!fs.existsSync(distDir)) fs.mkdirSync(distDir, { recursive: true });
-const zipPath = path.join(distDir, `pm-ai-skill-${tag}.zip`);
-const stage = path.join(distDir, 'pm-ai-skill');
+const zipPath = path.join(distDir, `itxinfei-pm-skill-${tag}.zip`);
+const stage = path.join(distDir, 'itxinfei-pm-skill');
 fs.rmSync(stage, { recursive: true, force: true });
 fs.mkdirSync(stage, { recursive: true });
 const include = [
@@ -109,7 +109,7 @@ for (const item of include) {
 if (process.platform === 'win32') {
   execSync(`powershell -NoProfile -Command "Compress-Archive -Path '${stage}' -DestinationPath '${zipPath}' -Force"`, { cwd: root, stdio: 'pipe' });
 } else {
-  execSync(`cd "${distDir}" && zip -qr "${path.basename(zipPath)}" pm-ai-skill`, { stdio: 'pipe' });
+  execSync(`cd "${distDir}" && zip -qr "${path.basename(zipPath)}" itxinfei-pm-skill`, { stdio: 'pipe' });
 }
 fs.rmSync(stage, { recursive: true, force: true });
 const zipSize = (fs.statSync(zipPath).size / 1024 / 1024).toFixed(1);
@@ -130,7 +130,7 @@ async function createGitHub() {
     Authorization: `Bearer ${token}`,
     Accept: 'application/vnd.github+json',
     'Content-Type': 'application/json',
-    'User-Agent': 'pm-ai-skill-release',
+    'User-Agent': 'itxinfei-pm-skill-release',
   };
 
   let release;
@@ -163,7 +163,7 @@ async function createGitHub() {
   const buf = fs.readFileSync(zipPath);
   const up = await fetch(uploadUrl, {
     method: 'POST',
-    headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/zip', 'User-Agent': 'pm-ai-skill-release' },
+    headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/zip', 'User-Agent': 'itxinfei-pm-skill-release' },
     body: buf,
   });
   if (up.ok) {
