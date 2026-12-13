@@ -11,12 +11,12 @@ Everywhere a PM gets stuck in a year is in here: intake, research, competitors, 
 Bring what you already have. It reads before it asks, then grades your output: shippable, or two things to fix first.
 
 [![npm](https://img.shields.io/npm/v/@itxinfei/pm-ai-skill.svg?style=flat-square)](https://www.npmjs.com/package/@itxinfei/pm-ai-skill)
-[![Release](https://img.shields.io/github/v/release/itxinfei/pm-ai-skill?style=flat-square&label=Release)](https://github.com/itxinfei/pm-ai-skill/releases)
+[![Release](https://img.shields.io/github/v/release/itxinfei/pm-ai-skill?style=flat-square&label=Release)](https://github.com/itxinfei/itxinfei-pm-skill/releases)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 [![Author](https://img.shields.io/badge/Author-itxinfei%20%E5%BF%83%E9%A3%9E%E4%B8%BA%E4%BD%A0%E9%A3%9E-orange.svg?style=flat-square)](https://github.com/itxinfei)
-[![Stars](https://img.shields.io/github/stars/itxinfei/pm-ai-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/pm-ai-skill/stargazers)
+[![Stars](https://img.shields.io/github/stars/itxinfei/pm-ai-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/itxinfei-pm-skill/stargazers)
 
-[GitHub](https://github.com/itxinfei/pm-ai-skill) · [Gitee](https://gitee.com/itxinfei/pm-ai-skill) · [Releases](https://github.com/itxinfei/pm-ai-skill/releases) · [Capabilities](docs/capability.md) · [Prompt library](docs/prompt-reference.md) · [Workflows](docs/workflow-guide.md) · [FAQ](docs/faq.md)
+[GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [Releases](https://github.com/itxinfei/itxinfei-pm-skill/releases) · [Capabilities](docs/capability.md) · [Prompt library](docs/prompt-reference.md) · [Workflows](docs/workflow-guide.md) · [FAQ](docs/faq.md)
 
 By itxinfei (心飞为你飞) · [中文](README.md)
 
@@ -118,9 +118,9 @@ If that does not work, pick another route:
 
 | Route | How |
 |---|---|
-| Windows | `irm https://gitee.com/itxinfei/pm-ai-skill/raw/main/install.ps1 \| iex` |
-| macOS / Linux | `curl -fsSL https://gitee.com/itxinfei/pm-ai-skill/raw/main/install.sh \| bash` |
-| Release zip | Download the [latest zip](https://github.com/itxinfei/pm-ai-skill/releases/latest), unzip, run `node bin/index.js install` |
+| Windows | `irm https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.ps1 \| iex` |
+| macOS / Linux | `curl -fsSL https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.sh \| bash` |
+| Release zip | Download the [latest zip](https://github.com/itxinfei/itxinfei-pm-skill/releases/latest), unzip, run `node bin/index.js install` |
 | Nothing at all | Paste [system-prompt.md](skill-source/system-prompt.md) into any AI's system prompt |
 
 The scripts detect which tools you have and install into each one found:
@@ -344,7 +344,7 @@ assets/         3 HTML reports      evals/      27 regression cases
 
 MIT License · itxinfei (心飞为你飞)
 
-[GitHub](https://github.com/itxinfei/pm-ai-skill) · [Gitee](https://gitee.com/itxinfei/pm-ai-skill) · [Issues](https://github.com/itxinfei/pm-ai-skill/issues)
+[GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [Issues](https://github.com/itxinfei/itxinfei-pm-skill/issues)
 
 </div>
 

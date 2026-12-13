@@ -11,12 +11,12 @@
 手上有材料就直接给。它先读再问，不从头盘问；读完给产出打分，能发还是得补哪两处，一句话说清。
 
 [![npm](https://img.shields.io/npm/v/@itxinfei/pm-ai-skill.svg?style=flat-square)](https://www.npmjs.com/package/@itxinfei/pm-ai-skill)
-[![Release](https://img.shields.io/github/v/release/itxinfei/pm-ai-skill?style=flat-square&label=Release)](https://github.com/itxinfei/pm-ai-skill/releases)
+[![Release](https://img.shields.io/github/v/release/itxinfei/pm-ai-skill?style=flat-square&label=Release)](https://github.com/itxinfei/itxinfei-pm-skill/releases)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 [![Author](https://img.shields.io/badge/Author-itxinfei%20%E5%BF%83%E9%A3%9E%E4%B8%BA%E4%BD%A0%E9%A3%9E-orange.svg?style=flat-square)](https://github.com/itxinfei)
-[![Stars](https://img.shields.io/github/stars/itxinfei/pm-ai-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/pm-ai-skill/stargazers)
+[![Stars](https://img.shields.io/github/stars/itxinfei/pm-ai-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/itxinfei-pm-skill/stargazers)
 
-[Gitee](https://gitee.com/itxinfei/pm-ai-skill) · [GitHub](https://github.com/itxinfei/pm-ai-skill) · [发行版](https://github.com/itxinfei/pm-ai-skill/releases) · [能力清单](docs/capability.md) · [提示词库](docs/prompt-reference.md) · [工作流](docs/workflow-guide.md) · [FAQ](docs/faq.md)
+[Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [发行版](https://github.com/itxinfei/itxinfei-pm-skill/releases) · [能力清单](docs/capability.md) · [提示词库](docs/prompt-reference.md) · [工作流](docs/workflow-guide.md) · [FAQ](docs/faq.md)
 
 作者 itxinfei（心飞为你飞） · [English](README_EN.md)
 
@@ -116,9 +116,9 @@ npx @itxinfei/pm-ai-skill install
 
 | 方式 | 怎么装 |
 |---|---|
-| Windows | `irm https://gitee.com/itxinfei/pm-ai-skill/raw/main/install.ps1 \| iex` |
-| macOS / Linux | `curl -fsSL https://gitee.com/itxinfei/pm-ai-skill/raw/main/install.sh \| bash` |
-| 发行包 | 下 [最新 zip](https://github.com/itxinfei/pm-ai-skill/releases/latest)，解压后 `node bin/index.js install` |
+| Windows | `irm https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.ps1 \| iex` |
+| macOS / Linux | `curl -fsSL https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.sh \| bash` |
+| 发行包 | 下 [最新 zip](https://github.com/itxinfei/itxinfei-pm-skill/releases/latest)，解压后 `node bin/index.js install` |
 | 什么都不装 | 把 [system-prompt.md](skill-source/system-prompt.md) 粘进任意 AI 的系统提示词 |
 
 脚本会自动扫你装了哪些工具，有几个装几个：
@@ -341,7 +341,7 @@ assets/         3 个 HTML 报告     evals/      27 条回归用例
 
 MIT License · itxinfei（心飞为你飞）
 
-[Gitee](https://gitee.com/itxinfei/pm-ai-skill) · [GitHub](https://github.com/itxinfei/pm-ai-skill) · [Issues](https://github.com/itxinfei/pm-ai-skill/issues)
+[Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [Issues](https://github.com/itxinfei/itxinfei-pm-skill/issues)
 
 </div>
 

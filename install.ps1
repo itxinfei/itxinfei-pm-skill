@@ -1,6 +1,6 @@
-﻿# PM-AI-Skill 一键安装脚本（Windows PowerShell）
+# PM-AI-Skill 一键安装脚本（Windows PowerShell）
 # 支持所有主流 AI CLI 和 IDE
-# 用法：irm https://gitee.com/itxinfei/pm-ai-skill/raw/main/install.ps1 | iex
+# 用法：irm https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.ps1 | iex
 
 $ErrorActionPreference = 'Stop'
 $skillName = 'pm-ai-skill'
@@ -14,8 +14,8 @@ if (Test-Path -LiteralPath $tmpDir) { Remove-Item -LiteralPath $tmpDir -Recurse 
 
 # 1. 下载。Gitee 的 archive 链接有时返回网页不是 zip，所以下回来要验一下文件头
 $sources = @(
-    'https://github.com/itxinfei/pm-ai-skill/archive/refs/heads/main.zip',
-    'https://gitee.com/itxinfei/pm-ai-skill/repository/archive/main.zip'
+    'https://github.com/itxinfei/itxinfei-pm-skill/archive/refs/heads/main.zip',
+    'https://gitee.com/itxinfei/itxinfei-pm-skill/repository/archive/main.zip'
 )
 $gotIt = $false
 Write-Host "[1/4] 下载中..."
@@ -38,7 +38,7 @@ foreach ($url in $sources) {
 }
 if (-not $gotIt) {
     Write-Host "两个源都没取到。手动下载后解压，运行 node bin\index.js install：" -ForegroundColor Red
-    Write-Host "  https://github.com/itxinfei/pm-ai-skill/releases/latest"
+    Write-Host "  https://github.com/itxinfei/itxinfei-pm-skill/releases/latest"
     return
 }
 
@@ -47,7 +47,7 @@ try {
     Expand-Archive -Path $tmpZip -DestinationPath $tmpDir -Force -ErrorAction Stop
 } catch {
     Write-Host "解压失败：$($_.Exception.Message)" -ForegroundColor Red
-    Write-Host "文件可能没下完整，请手动下载 Release 包：https://github.com/itxinfei/pm-ai-skill/releases/latest"
+    Write-Host "文件可能没下完整，请手动下载 Release 包：https://github.com/itxinfei/itxinfei-pm-skill/releases/latest"
     return
 }
 $extractedRoot = Get-ChildItem -LiteralPath $tmpDir -Directory | Select-Object -First 1

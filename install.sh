@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # PM-AI-Skill 一键安装脚本（macOS / Linux）
 # 支持所有主流 AI CLI 和 IDE
-# 用法：curl -fsSL https://gitee.com/itxinfei/pm-ai-skill/raw/main/install.sh | bash
+# 用法：curl -fsSL https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.sh | bash
 
 set -e
 
@@ -22,8 +22,8 @@ TMP_ZIP="$TMP_DIR/pm-ai-skill.zip"
 # 1. 下载。Gitee 的 archive 链接有时返回网页不是 zip，所以下回来先验一遍能不能解压
 echo "[1/4] 下载中..."
 SOURCES=(
-    "https://github.com/itxinfei/pm-ai-skill/archive/refs/heads/main.zip"
-    "https://gitee.com/itxinfei/pm-ai-skill/repository/archive/main.zip"
+    "https://github.com/itxinfei/itxinfei-pm-skill/archive/refs/heads/main.zip"
+    "https://gitee.com/itxinfei/itxinfei-pm-skill/repository/archive/main.zip"
 )
 OK=0
 for url in "${SOURCES[@]}"; do
@@ -42,7 +42,7 @@ done
 
 if [ "$OK" -eq 0 ]; then
     echo "两个源都没取到。手动下载后解压，运行 node bin/index.js install："
-    echo "  https://github.com/itxinfei/pm-ai-skill/releases/latest"
+    echo "  https://github.com/itxinfei/itxinfei-pm-skill/releases/latest"
     exit 1
 fi
 

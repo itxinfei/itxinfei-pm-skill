@@ -41,12 +41,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/itxinfei/pm-ai-skill.git"
+    "url": "git+https://github.com/itxinfei/itxinfei-pm-skill.git"
   },
   "bugs": {
-    "url": "https://github.com/itxinfei/pm-ai-skill/issues"
+    "url": "https://github.com/itxinfei/itxinfei-pm-skill/issues"
   },
-  "homepage": "https://github.com/itxinfei/pm-ai-skill#readme",
+  "homepage": "https://github.com/itxinfei/itxinfei-pm-skill#readme",
   "dependencies": {
     "archiver": "^7.0.1",
     "commander": "^12.1.0"

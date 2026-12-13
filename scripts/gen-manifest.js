@@ -77,7 +77,7 @@ const manifest = {
   name: skill.name,
   version: skill.version,
   author: 'itxinfei（心飞为你飞）',
-  repo: 'https://github.com/itxinfei/pm-ai-skill',
+  repo: 'https://github.com/itxinfei/itxinfei-pm-skill',
   license: 'MIT',
   totalModules: modules.length,
   categories: categories.map((c) => ({ name: c.name, count: c.count })),

@@ -125,8 +125,8 @@ pm-ai-skill doc tools         # 查看 PM 工具速查
 
 itxinfei（心飞为你飞）。
 
-- GitHub：https://github.com/itxinfei/pm-ai-skill
-- Gitee：https://gitee.com/itxinfei/pm-ai-skill
+- GitHub：https://github.com/itxinfei/itxinfei-pm-skill
+- Gitee：https://gitee.com/itxinfei/itxinfei-pm-skill
 - npm：https://www.npmjs.com/package/@itxinfei/pm-ai-skill
 
 有问题提 Issue，别发邮件，看不到。
