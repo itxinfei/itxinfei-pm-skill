@@ -1,0 +1,4 @@
+# 站点路径规则（Cloudflare Pages）
+/itxinfei-pm-skill/       /            200
+/itxinfei-pm-skill        /itxinfei-pm-skill/      301
+/itxinfei-pm-skill/*      /:splat       200
