@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>登录 · itxinfei-pm-skill</title>
+<title>心飞产品经理 AI Skill · 能力演示</title>
 <script>
 (function(){var K='xinfei:demo:gate:itxinfei-pm-skill';function ok(){try{var v=JSON.parse(localStorage.getItem(K)||'null');return v&&Date.now()-v.t<43200000}catch(e){return false}}function gate(){document.body.insertAdjacentHTML('beforeend','<div style="position:fixed;inset:0;background:rgba(15,23,42,.14);backdrop-filter:blur(2px) saturate(104%);display:grid;place-items:center;padding:16px;z-index:9"><div style="max-width:420px;width:100%;background:#fff;border-radius:14px;box-shadow:0 24px 60px rgba(8,14,24,.3);border:1px solid rgba(255,255,255,.7);padding:24px;text-align:center"><p style="font-size:14px;color:#334155;margin:0 0 12px">微信关注公众号「心飞为你飞」，回复 <b>itxinfei-pm-skill</b> 获取访问码</p><input id="cg" style="width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:14px" placeholder="访问码"><button id="cb" style="margin-top:12px;width:100%;padding:10px;background:#8D46E7;color:#fff;border:0;border-radius:8px;font-size:14px">进入演示</button><p id="ce" style="color:#dc2626;font-size:12px;margin-top:8px;min-height:16px"></p></div>');var i=document.getElementById('cg'),b=document.getElementById('cb');b.onclick=function(){if(i.value.trim()!=='itxinfei'){document.getElementById('ce').textContent='口令不正确，请确认公众号回复后重试';return}localStorage.setItem(K,JSON.stringify({t:Date.now()}));location.reload()}}document.addEventListener('DOMContentLoaded',function(){if(!ok())gate()})})();
 </script>
@@ -28,8 +28,8 @@ button{width:100%;margin-top:20px;padding:10px;background:var(--p);color:#fff;bo
 <body data-demo-standalone="1">
 <div class="box">
 <span class="k">心飞系列 · ITXINFEI PM SKILL</span>
-<h1>itxinfei-pm-skill</h1>
-<p class="s">演示环境 · 账号与密码已预填</p>
+<h1>心飞产品经理 AI Skill</h1>
+<p class="s">AI 技能类产品，只有一个能力演示页，不做多端拆分；演示账号已预填</p>
 <label for="u">账号</label><input id="u" value="admin" autocomplete="off">
 <label for="p">密码</label><input id="p" type="password" value="123456" autocomplete="off">
 <button id="go">登录</button>
