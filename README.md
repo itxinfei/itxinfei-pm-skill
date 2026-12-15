@@ -18,7 +18,7 @@
 [![Author](https://img.shields.io/badge/Author-itxinfei%20%E5%BF%83%E9%A3%9E%E4%B8%BA%E4%BD%A0%E9%A3%9E-orange.svg?style=flat-square)](https://github.com/itxinfei)
 [![Stars](https://img.shields.io/github/stars/itxinfei/itxinfei-pm-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/itxinfei-pm-skill/stargazers)
 
-[Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [发行版](https://github.com/itxinfei/itxinfei-pm-skill/releases) · [能力清单](docs/capability.md) · [提示词库](docs/prompt-reference.md) · [工作流](docs/workflow-guide.md) · [FAQ](docs/faq.md)
+[Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [官网](https://itxinfei-pm-skill.pages.dev/) · [在线演示](https://itxinfei-pm-skill.pages.dev/demo/) · [发行版](https://github.com/itxinfei/itxinfei-pm-skill/releases) · [能力清单](docs/capability.md) · [提示词库](docs/prompt-reference.md) · [工作流](docs/workflow-guide.md) · [FAQ](docs/faq.md)
 
 作者 itxinfei（心飞为你飞） · [English](README_EN.md)
 
@@ -355,7 +355,7 @@ assets/         3 个 HTML 报告     evals/      27 条回归用例
 
 MIT License · itxinfei（心飞为你飞）
 
-[Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [Issues](https://github.com/itxinfei/itxinfei-pm-skill/issues)
+[Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [官网](https://itxinfei-pm-skill.pages.dev/) · [在线演示](https://itxinfei-pm-skill.pages.dev/demo/) · [Issues](https://github.com/itxinfei/itxinfei-pm-skill/issues)
 
 </div>
 
