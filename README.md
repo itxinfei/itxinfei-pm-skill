@@ -359,6 +359,34 @@ MIT License · itxinfei（心飞为你飞）
 
 </div>
 
+## 界面截图
+
+> 本项目是命令行 AI Skill（npm 包），没有图形界面；以下为 2026-12-15 在本机实际运行 `bin/index.js` 的真实输出，终端外框仅为排版呈现，输出内容未改动。
+
+<div align="center">
+<img src="docs/screenshots/cli-help.png" alt="终端实测 · CLI 命令总览（node bin/index.js --help）" width="100%">
+</div>
+
+<p align="center"><sub>终端实测 · CLI 命令总览（node bin/index.js --help）</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/cli-info.png" alt="终端实测 · Skill 元信息（node bin/index.js info）" width="100%">
+</div>
+
+<p align="center"><sub>终端实测 · Skill 元信息（node bin/index.js info）</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/cli-template.png" alt="终端实测 · PRD 模板（node bin/index.js template prd）" width="100%">
+</div>
+
+<p align="center"><sub>终端实测 · PRD 模板（node bin/index.js template prd）</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/cli-eval.png" alt="终端实测 · 行为回归用例列表（node bin/index.js eval）" width="100%">
+</div>
+
+<p align="center"><sub>终端实测 · 行为回归用例列表（node bin/index.js eval）</sub></p>
+
 ## License
 
 本项目基于 MIT 开源协议发布，详见 [LICENSE](LICENSE)。
