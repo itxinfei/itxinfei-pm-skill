@@ -8,6 +8,8 @@
 
 产品经理一年里会卡住的地方都在这：接需求、做调研、看竞品、定策略、写文档、对数据、谈增长。
 
+痛点和解法直接对应：材料散在各处、每次从头盘问 → 先读你给的东西再问一句；产出质量没标准、能不能发靠感觉 → 六视角评审 + 0-3 分打分，有一项 0 分直接判不能发；一种工具一套插件包、装不全 → 单个 skill 一键装 13 种工具。
+
 手上有材料就直接给。它先读再问，不从头盘问；读完给产出打分，能发还是得补哪两处，一句话说清。
 
 [![npm](https://img.shields.io/npm/v/itxinfei-pm-skill.svg?style=flat-square)](https://www.npmjs.com/package/itxinfei-pm-skill)
@@ -102,8 +104,10 @@ GitHub 上几个热门的 PM skill，盘点在 [docs/awesome-pm-skills.md](docs/
 
 ## 安装
 
+启动命令（全局安装并初始化）：
+
 ```bash
-npm i -g itxinfei-pm-skill && itxinfei-pm-skill install
+npm install -g itxinfei-pm-skill && itxinfei-pm-skill install
 ```
 
 不想全局装，用 npx 跑一次：
@@ -257,6 +261,16 @@ itxinfei-pm-skill status
 ```
 
 ---
+
+## 关键数字
+
+以下是本仓库 skill 的内容统计，不是性能压测数据：
+
+- **76 个模块**，分十类覆盖产品经理全流程；**13 种 AI 工具**一键安装
+- **6 条**核心链路（A-F）、**6 视角**评审、**3 档**严格度
+- **15 个模板 + 15 份样例**，每份样例末尾写明「为什么算合格」
+- **27 条**回归用例，**3 个**单文件 HTML 报告模板
+- 当前版本 1.2.7，MIT 协议
 
 ## 76 个模块
 
