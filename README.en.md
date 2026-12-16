@@ -118,8 +118,8 @@ If that does not work, pick another route:
 
 | Route | How |
 |---|---|
-| Windows | `irm https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.ps1 \| iex` |
-| macOS / Linux | `curl -fsSL https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.sh \| bash` |
+| Windows | `irm https://gitee.com/itxinfei/itxinfei-pm-skill/raw/master/install.ps1 \| iex` |
+| macOS / Linux | `curl -fsSL https://gitee.com/itxinfei/itxinfei-pm-skill/raw/master/install.sh \| bash` |
 | Release zip | Download the [latest zip](https://github.com/itxinfei/itxinfei-pm-skill/releases/latest), unzip, run `node bin/index.js install` |
 | Nothing at all | Paste [system-prompt.md](skill-source/system-prompt.md) into any AI's system prompt |
 

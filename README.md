@@ -120,8 +120,8 @@ npx itxinfei-pm-skill install
 
 | 方式 | 怎么装 |
 |---|---|
-| Windows | `irm https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.ps1 \| iex` |
-| macOS / Linux | `curl -fsSL https://gitee.com/itxinfei/itxinfei-pm-skill/raw/main/install.sh \| bash` |
+| Windows | `irm https://gitee.com/itxinfei/itxinfei-pm-skill/raw/master/install.ps1 \| iex` |
+| macOS / Linux | `curl -fsSL https://gitee.com/itxinfei/itxinfei-pm-skill/raw/master/install.sh \| bash` |
 | 发行包 | 下 [最新 zip](https://github.com/itxinfei/itxinfei-pm-skill/releases/latest)，解压后 `node bin/index.js install` |
 | 什么都不装 | 把 [system-prompt.md](skill-source/system-prompt.md) 粘进任意 AI 的系统提示词 |
 
