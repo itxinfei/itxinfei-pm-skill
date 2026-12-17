@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/brand/banner.png" alt="心飞 PM Skill · ITXINFEI PM SKILL" width="100%"/>
+
 # itxinfei-pm-skill
 
 产品经理干活用的 AI 助手 · 76 个模块 · 13 种工具 · 中文
@@ -20,7 +22,7 @@
 
 [Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [官网](https://itxinfei-pm-skill.pages.dev/) · [在线演示](https://itxinfei-pm-skill.pages.dev/demo/) · [发行版](https://github.com/itxinfei/itxinfei-pm-skill/releases) · [能力清单](docs/capability.md) · [提示词库](docs/prompt-reference.md) · [工作流](docs/workflow-guide.md) · [FAQ](docs/faq.md)
 
-作者 itxinfei（心飞为你飞） · [English](README_EN.md)
+作者 itxinfei（心飞为你飞） · [English](README.en.md)
 
 </div>
 

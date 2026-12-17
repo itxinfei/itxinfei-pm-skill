@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/brand/banner.png" alt="ITXINFEI PM SKILL" width="100%"/>
+
 # itxinfei-pm-skill
 
 A working AI assistant for product managers · 76 modules · 13 tools · Chinese-native
