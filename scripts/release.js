@@ -94,7 +94,7 @@ fs.rmSync(stage, { recursive: true, force: true });
 fs.mkdirSync(stage, { recursive: true });
 const include = [
   'bin', 'docs', 'examples', 'templates', 'assets', 'evals', 'skill-source', 'scripts',
-  'README.md', 'README_EN.md', 'LICENSE', 'CHANGELOG.md', 'CONTRIBUTING.md',
+  'README.md', 'README.en.md', 'LICENSE', 'CHANGELOG.md', 'CONTRIBUTING.md',
   'CODE_OF_CONDUCT.md', 'SECURITY.md', 'package.json', 'package-lock.json',
   'install.ps1', 'install.sh',
   // 依赖一起打进去，下载解压就能跑，不用再 npm install

@@ -18,7 +18,7 @@ function exists(p) { return fs.existsSync(path.join(root, p)); }
 
 // 1. 必需文件
 const required = [
-  'README.md', 'README_EN.md', 'LICENSE', 'CHANGELOG.md', 'CONTRIBUTING.md',
+  'README.md', 'README.en.md', 'LICENSE', 'CHANGELOG.md', 'CONTRIBUTING.md',
   'CODE_OF_CONDUCT.md', 'SECURITY.md', 'package.json', '.gitignore', '.editorconfig',
   'install.ps1', 'install.sh', 'bin/index.js',
   'skill-source/skill.json', 'skill-source/SKILL.md', 'skill-source/system-prompt.md', 'skill-source/triggers.md',
