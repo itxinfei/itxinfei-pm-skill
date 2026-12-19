@@ -1,411 +1,283 @@
-<div align="center">
+<p align="center"><img src="docs/brand/banner.png" alt="心飞 PM Skill · ITXINFEI PM SKILL" width="100%"/></p>
 
-<img src="docs/brand/banner.png" alt="心飞 PM Skill · ITXINFEI PM SKILL" width="100%"/>
+<h1 align="center">itxinfei-pm-skill · 产品经理全链路 AI 助手</h1>
 
-# itxinfei-pm-skill
+<p align="center">
+  <b>76 个模块装进一个 skill，装一次，13 种 AI 工具都能用</b><br/>
+  需求发现 · 用户调研 · 竞品市场 · 策略规划 · 方案设计 · 文档输出 · 协作沟通 · 数据度量 · 商用增长 · 自我成长 · 中文原生 · MIT
+</p>
 
-产品经理干活用的 AI 助手 · 76 个模块 · 13 种工具 · 中文
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-pm-skill" target="_blank"><b>Gitee</b></a> ·
+  <a href="https://github.com/itxinfei/itxinfei-pm-skill" target="_blank"><b>GitHub</b></a> ·
+  <a href="https://www.npmjs.com/package/itxinfei-pm-skill" target="_blank"><b>npm</b></a> ·
+  <a href="https://itxinfei-pm-skill.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-pm-skill.pages.dev/demo/"><b>🖥️ 在线演示</b></a> ·
+  <a href="https://github.com/itxinfei/itxinfei-pm-skill/releases"><b>发行版</b></a> ·
+  <a href="https://github.com/itxinfei/itxinfei-pm-skill/issues"><b>Issues</b></a>
+</p>
 
-76 个模块装进一个 skill，装一次，13 个 AI 工具都能用。
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-pm-skill/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-pm-skill/badge/star.svg?theme=gvp" alt="star"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-pm-skill/members"><img src="https://gitee.com/itxinfei/itxinfei-pm-skill/badge/fork.svg?theme=gvp" alt="fork"></a>
+</p>
 
-产品经理一年里会卡住的地方都在这：接需求、做调研、看竞品、定策略、写文档、对数据、谈增长。
+<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
 
-痛点和解法直接对应：材料散在各处、每次从头盘问 → 先读你给的东西再问一句；产出质量没标准、能不能发靠感觉 → 六视角评审 + 0-3 分打分，有一项 0 分直接判不能发；一种工具一套插件包、装不全 → 单个 skill 一键装 13 种工具。
-
-手上有材料就直接给。它先读再问，不从头盘问；读完给产出打分，能发还是得补哪两处，一句话说清。
-
-[![npm](https://img.shields.io/npm/v/itxinfei-pm-skill.svg?style=flat-square)](https://www.npmjs.com/package/itxinfei-pm-skill)
-[![Release](https://img.shields.io/github/v/release/itxinfei/itxinfei-pm-skill?style=flat-square&label=Release)](https://github.com/itxinfei/itxinfei-pm-skill/releases)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
-[![Author](https://img.shields.io/badge/Author-itxinfei%20%E5%BF%83%E9%A3%9E%E4%B8%BA%E4%BD%A0%E9%A3%9E-orange.svg?style=flat-square)](https://github.com/itxinfei)
-[![Stars](https://img.shields.io/github/stars/itxinfei/itxinfei-pm-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/itxinfei-pm-skill/stargazers)
-
-[Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [官网](https://itxinfei-pm-skill.pages.dev/) · [在线演示](https://itxinfei-pm-skill.pages.dev/demo/) · [发行版](https://github.com/itxinfei/itxinfei-pm-skill/releases) · [能力清单](docs/capability.md) · [提示词库](docs/prompt-reference.md) · [工作流](docs/workflow-guide.md) · [FAQ](docs/faq.md)
-
-作者 itxinfei（心飞为你飞） · [English](README.en.md)
-
-</div>
-
----
-
-## 从哪开始
-
-不用记模块名。对着一行找就行。
-
-| 你手上是什么情况 | 直接说这句 |
-|---|---|
-| 老板丢来一句需求，不知道能不能做 | 「这个需求帮我体检一下，该不该做」 |
-| 一堆访谈记录或差评，要提炼 | 「这些材料帮我抽出机会点，还有我该问没问到的」 |
-| 竞品上了个新功能，跟不跟 | 「拆一下这个功能，跟不跟给结论」 |
-| 要交 PRD / 路线图 / OKR | 「按模板写一份，写完告诉我够不够发」 |
-| 东西写完了，想过一遍 | 「六个视角评审，只说会出事的地方」 |
-| 明天上线 | 「上线前自查，列阻断项和兜底」 |
-| 留存掉了，要归因 | 「数据掉了，按指标树往下查」 |
-| 想涨价、想推上市 | 「定价方案 / 上市计划，先给判断再给东西」 |
-
-不知道归哪类就直接说事。它会先分诊，再决定给你结论还是给东西。
+<p align="center"><sub>本项目是命令行 AI Skill（npm 包），没有图形界面；在线演示为静态页面、入口访问码 <code>itxinfei</code>。当前版本 <code>1.2.7</code>，基于 MIT 协议开源。</sub></p>
 
 ---
 
-## 它和普通 AI 助手差在哪
+## 60 秒看懂
 
-|  | 普通 AI 帮你 | 这个 |
-|---|---|---|
-| 你说"写个 PRD" | 给你一个模板让你填 | 先问该不该做，过不了就劝你别写 |
-| 你给一堆访谈记录 | 概括成三条结论 | 抽出原声、按主题聚类、指出你该问却没问到什么 |
-| 你问"这份行不行" | 说"整体不错，可以完善一下" | 按五项打分，有一项 0 分就判不能发 |
-| 你要评审 | 给你一张问题清单 | 六个视角各挑一遍，把两个视角判断相反的地方单独拎出来 |
+itxinfei-pm-skill 是一个**产品经理干活用的中文 AI 助手 Skill**：把需求、调研、竞品、策略、PRD、评审、数据、增长等 76 个模块装进单个 skill，通过一条命令安装到本机检测到的 13 种 AI 工具（国产 4 个、国外 8 个、通用 `.agents/skills`）。它不是重写一遍你的材料，而是**先读你给的东西再问一句**，按「结论 / 产出 / 链路」三种方式给结果，并对产出做六视角评审与 0-3 分打分，有一项 0 分直接判不能发。
 
----
+| 维度 | 说明 |
+| --- | --- |
+| 定位 | 产品经理全流程 AI Skill（提示词 + 模板 + 样例 + CLI + HTML 报告），非独立 SaaS 服务 |
+| 形态 | npm 包（`itxinfei-pm-skill`，bin 入口 `bin/index.js`）+ 可粘贴的 `system-prompt.md` |
+| 内容规模 | 76 个模块（十类）、13 种 AI 工具适配、6 条链路、6 视角评审、15 模板 + 15 样例、27 条回归用例、3 个 HTML 报告 |
+| 运行方式 | `npm install -g` 后 `itxinfei-pm-skill install`，或 `npx` 单次运行，或下载 zip / 粘贴系统提示词 |
+| 开源 | MIT（见 [LICENSE](LICENSE)） |
 
-## 亮点
+> **它解决的痛点**：材料散在各处、每次从头盘问 → 先读再问；产出质量没标准、能不能发靠感觉 → 六视角评审 + 0-3 分打分，0 分否决；一种工具一套插件包、装不全 → 单个 skill 一键装 13 种工具。
 
-| | 亮点 | 具体是什么 |
-|---|---|---|
-| 1 | **76 个模块，十类全覆盖** | 需求 → 调研 → 竞品 → 策略 → 方案 → 文档 → 协作 → 数据 → 商用 → 成长。PM 一年要用的位置都在这 |
-| 2 | **先分诊再接活** | 判断类给结论、产出类给东西、链路类走流程。给错类型等于白干 |
-| 3 | **六条链路 A-F** | 想法到能开发、版本规划、数据掉了、做一轮调研、竞品驱动立项、上线前自查 |
-| 4 | **走链路不失控** | 开始前先报价几步；每步交接不超过 10 行；随时能停，停下不是半成品 |
-| 5 | **带东西来** | 十种常见材料的输入分诊，访谈、竞品截图、需求清单、数据表、上线计划、只有一个 deadline |
-| 6 | **先读再问** | 不反问"你想做什么"，先说"我从这份东西里看到三件事"，你纠正一句就走 |
-| 7 | **六视角评审** | 产品、研发、测试、设计、运营、法务各挑一遍，按阻断/重要/建议分级 |
-| 8 | **只报分歧** | 不给你十几条"建议完善异常流程"，给"支付超时后订单状态没定义，重复支付怎么办" |
-| 9 | **给产出打分** | 六类材料各五项，0-3 分，有一项 0 分直接判不能发 |
-| 10 | **敢说能发** | 材料够就判能发，最多两条加分项。挑刺挑多了，下次没人找你 |
-| 11 | **严格度三档** | 快速过筛 / 标准 / 终审。材料里出现"明天上线""已提测"，自动往终审靠 |
-| 12 | **HTML 报告** | 三个单文件模板，双击能看，直接打印成 PDF，比 Markdown 表格体面 |
-| 13 | **一键装 13 种工具** | 国产 4 个、国外 8 个、通用 `.agents/skills`，脚本自动扫你装了什么 |
-| 14 | **装一次全都有** | 单个 skill，不用像别的项目那样挑着装九个插件包 |
-| 15 | **15 个模板 + 15 份样例** | 模板告诉你填什么，样例告诉你填成什么样算合格，每份样例末尾写了"为什么算合格"。都能直接抄 |
-| 16 | **27 条回归用例** | 改完跑一遍，知道有没有把原来的行为改坏 |
-| 17 | **机器可读清单** | `manifest.json` 导出 76 个模块的 id/分类/定义，给自己的小工具用 |
-| 18 | **中文原生** | 不是翻译搬运，是按国内研发节奏写的：双周迭代、需求评审会、老板一句话要东西 |
+## 三条主线
 
----
-
-## 和同类比
-
-GitHub 上几个热门的 PM skill，盘点在 [docs/awesome-pm-skills.md](docs/awesome-pm-skills.md)。挑最常被拿来比的几项：
-
-| 维度 | 这个 | 头部那几个 |
-|---|---|---|
-| 模块 | 76，单个 skill | 72 - 95，多数拆成插件包 |
-| 语言 | 中文原生 | 英文为主 |
-| 安装 | 一条命令，自动扫本机 | 手动挑着装 |
-| 工具 | 13 种，含国产 4 个 | 主要 Claude Code |
-| 给产出打分 | 六类材料，0-3 分，0 分否决 | 少数有 |
-| HTML 报告 | 3 个模板，能打印 | 少见 |
-| 回归用例 | 27 条 | 少见 |
-| 真实样例 | 15 份，每份带"为什么算合格" | 200+（product-on-purpose） |
-
-输的地方说明白：模块数比不过 95 个的，样例数比不过 200 份的，star 数更比不了，那几家做了两年。
-
-强在两件别家不做的：**装一次全都有**，不用挑着装九个包；**对着你写好的东西给判断**，不是重写一遍。
-
----
-
-## 安装
-
-启动命令（全局安装并初始化）：
-
-```bash
-npm install -g itxinfei-pm-skill && itxinfei-pm-skill install
-```
-
-不想全局装，用 npx 跑一次：
-
-```bash
-npx itxinfei-pm-skill install
-```
-
-装不上，换一种：
-
-| 方式 | 怎么装 |
-|---|---|
-| Windows | `irm https://gitee.com/itxinfei/itxinfei-pm-skill/raw/master/install.ps1 \| iex` |
-| macOS / Linux | `curl -fsSL https://gitee.com/itxinfei/itxinfei-pm-skill/raw/master/install.sh \| bash` |
-| 发行包 | 下 [最新 zip](https://github.com/itxinfei/itxinfei-pm-skill/releases/latest)，解压后 `node bin/index.js install` |
-| 什么都不装 | 把 [system-prompt.md](skill-source/system-prompt.md) 粘进任意 AI 的系统提示词 |
-
-脚本会自动扫你装了哪些工具，有几个装几个：
-
-> **国产** WorkBuddy · TraeCode CN · Trae · 豆包
-> **国外** Claude Code · Codex · Gemini CLI · Cursor · Windsurf · Kiro · OpenCode · Continue
-> **通用** Cline · Roo Code 等 `.agents/skills`
-
-一份配置，逐份拷到各工具的目录，改一处不用改十三处。
-
-装完跑一次，确认装的是最新版：
-
-```bash
-itxinfei-pm-skill status
-```
-
-每个位置都显示 `1.2.7 最新` 才算装对。看到 `1.0.1 → 1.2.7 要更新`，说明你机器上还是旧 prompt，AI 拿到的能力比文档少一大截——**旧版不会自动更新**，再跑一次 `install`。覆盖前旧版会备份到 `~/.itxinfei-pm-skill-backup/1.0.1/`，装坏了能退回去。
-
-装完不只是提示词。模板、样例、文档、HTML 报告都在同一个目录下（`templates/`、`examples/`、`docs/`、`assets/`），AI 要取模板时直接读原件，不会照着记忆默写一遍。
-
----
-
-## 能干什么
-
-### 三种活，三种给法
-
-| 你说 | 它给 |
-|---|---|
-| "该不该做""值不值""是真需求还是客气话" | 结论 + 依据，不给文档 |
-| "写个 PRD""排个优先级""画个路线图" | 对着模块出东西 |
-| "从头推到能开发" | 走链路：需求体检 → PRD → 评审 → 埋点 |
-
-判断标准只有一句：你要的是一个结论，还是一份能交出去的东西。
-
-### 六条链路
-
-| 链路 | 什么时候用 | 走哪几步 |
-|---|---|---|
-| A 想法到能开发 | 有个新想法要落地 | 需求体检 → PRD → 评审 → 改 → 埋点 |
-| B 版本规划 | 需求一堆，不知道先做哪个 | 需求池 → 排序 → 路线图 |
-| C 数据掉了 | 留存、转化下坡 | 看数 → 归因 → 实验 → 埋点 → 复盘 |
-| D 做一轮调研 | 想知道用户到底怎么想 | 目标 → 校正问题 → 问卷/访谈 → 分析 → 转需求 |
-| E 竞品驱动立项 | 竞品做了个东西，要不要跟 | 竞品拆解 → 该不该跟 → 接 A |
-| F 上线前自查 | 明天就发 | Pre-mortem → 走查 → 埋点核验 → 灰度 |
-
-> 硬规则只有一条：上一步的产出必须是下一步的合法输入。接不上，说明这一步没做完。
-
-### 手上有东西，交给你
-
-多数人是攥着材料来的，那句"帮我看看"根本说不清要什么。
-
-| 手上有 | 给你 |
-|---|---|
-| 访谈录音、笔记 | 机会清单 + 该问却没问到的问题 |
-| 竞品截图、财报 | 对比表 + 跟不跟的结论 |
-| 一句"我想做个 XX" | 做不做的判断 + 下一步 |
-| 写好的 PRD | 打分，不重写 |
-| 需求清单 | 排序 + 建议砍掉的名单 |
-| 数据报表 | 结论 + 可能原因 + 怎么验证 |
-| 上线计划 | 风险清单 + 阻断项 + 兜底 |
-| 差评截图 | 归类 + 影响面 + 改不改 |
-| 立项申请 | 缺口 + 该不该上会 |
-| 只有一个 deadline | 最小可交付范围 |
-
-材料不够会直接报缺什么，不拿通用话术糊上。
-
-### 六个视角轮流挑刺
-
-| 视角 | 盯什么 |
-|---|---|
-| 产品 | 目标清不清楚、范围有没有蔓延、值不值 |
-| 研发 | 能不能做、接口清不清、要多久 |
-| 测试 | 怎么验、异常路径、边界在哪 |
-| 设计 | 交互一致、空状态、有没有反馈 |
-| 运营 | 埋点、灰度、回滚 |
-| 法务 | 隐私、合规、内容审核 |
-
-按 **阻断 / 重要 / 建议** 分三级，结论三档：能上、有条件能上、不能上。
-
-> 值钱的不是结论，是分歧。两个视角判断相反的地方，才是会上要吵的事。
-
-材料太糙（只有一句话或几张截图）时，先列缺口，不硬评。
-
-### 给已有的东西打分
-
-| 手上是什么 | 查什么（每项 0-3 分） |
-|---|---|
-| PRD | 问题定义、目标与验收、范围边界、依赖与风险、埋点 |
-| 竞品分析 | 结论先行、证据可查、差距量化、动作建议 |
-| 数据复盘 | 假设明确、口径一致、归因分层、下一步具体 |
-| 立项申请 | 市场判断、模型可信、资源匹配、风险与退出条件 |
-| 访谈记录 | 样本交代、原声摘录、聚类有据、机会可验 |
-| 上线计划 | 灰度规则、回滚条件、责任到人、指标观测 |
-
-**有一项 0 分，直接判不能发。** 结论只有三档：能发 / 补两处再发 / 重写。
-
-反过来同样守规矩：能发就说能发。挑刺挑多了，下次没人找你。
-
-### 输出的不只有 Markdown
-
-三个单文件 HTML 报告模板，内联样式，双击就能看，也能直接打印成 PDF。
-
-| 模板 | 里面有什么 |
-|---|---|
-| `asset report` | 汇报页：一句话结论、指标卡、进度、风险表 |
-| `asset review` | 评审页：六视角评分、问题分级、分歧点两列对比 |
-| `asset grade` | 打分页：结论三档、维度分数（点阵）、扣分挂原文引用、必须补的几处 |
-
-给老板看的周报、评审会发的材料，比 Markdown 表格体面得多。
-
----
-
-## 命令
-
-| 命令 | 干什么 |
-|---|---|
-| `itxinfei-pm-skill status` | 看每个工具里装的是哪一版。旧版会标 `1.0.1 → 1.2.7 要更新` |
-| `itxinfei-pm-skill install` | 装到本机检测到的所有 AI 工具。覆盖前把旧版备份到 `~/.itxinfei-pm-skill-backup/` |
-| `itxinfei-pm-skill template prd` | 取模板（14 个） |
-| `itxinfei-pm-skill example grade` | 看样例（15 份，看"做成什么样算合格"） |
-| `itxinfei-pm-skill doc prompt` | 查文档（能力 / 提示词 / 工作流 / FAQ / 工具 / 盘点 / 交付 / 链路 / 打分） |
-| `itxinfei-pm-skill flow "一句话需求"` | 一次出三份：需求体检卡、PRD 骨架、飞书导入稿 |
-| `itxinfei-pm-skill deliver feishu 你的.md` | 转成飞书能直接导入的稿子，并把会变形的表格、跳级标题、三层列表挑出来 |
-| `itxinfei-pm-skill score all 输出目录` | 27 条用例打分，同一批输出跑两次分数一样 |
-| `itxinfei-pm-skill asset report` | 导 HTML（report / review / grade） |
-| `itxinfei-pm-skill eval` | 看 27 条行为回归用例，带 id 看单条 |
-| `itxinfei-pm-skill manifest` | 导机器可读清单，给脚本和自己的小工具用 |
-| `itxinfei-pm-skill info` | 看版本和装了哪些工具 |
-
-平时不用记命令，说人话就行：
-
-```
-这份 PRD 你打个分，能不能进评审
-这份访谈记录你帮我看看，能提炼出什么
-用 RICE 排一下这几个需求，再用 MoSCoW 砍 MVP
-```
-
----
+1. **先分诊再接活**：判断类给结论 + 依据（不写文档），产出类对着模块出东西（PRD / 路线图 / 评审），链路类走 A-F 六条流程（想法到能开发、版本规划、数据归因、调研、竞品立项、上线自查）；上一步产出必须是下一步的合法输入。
+2. **评审与打分闭环**：产品、研发、测试、设计、运营、法务六视角各挑一遍，按阻断 / 重要 / 建议分级，结论三档（能上 / 有条件能上 / 不能上）；PRD、竞品、复盘、立项、访谈、上线计划六类材料各五项 0-3 分，有一项 0 分直接判不能发。
+3. **一次安装多工具复用**：单个 skill 自动扫描本机已安装的 AI CLI / IDE，逐份拷贝到各工具目录，改一处不用改十三处；模板、样例、文档、HTML 报告随包分发，AI 直接读原件而非凭记忆默写。
 
 ## 关键数字
 
-以下是本仓库 skill 的内容统计，不是性能压测数据：
+以下为 2026-12-19 对当前工作区的结构统计与项目自述（非性能压测数据）：
 
-- **76 个模块**，分十类覆盖产品经理全流程；**13 种 AI 工具**一键安装
-- **6 条**核心链路（A-F）、**6 视角**评审、**3 档**严格度
-- **15 个模板 + 15 份样例**，每份样例末尾写明「为什么算合格」
-- **27 条**回归用例，**3 个**单文件 HTML 报告模板
-- 当前版本 1.2.7，MIT 协议
+- **版本**：`package.json` 与 `manifest.json` 均为 **1.2.7**；Node 版本见 `.nvmrc`（**24.16.0**）。
+- **模块**：**76 个**，分十类（需求发现与优先级 8、用户调研 11、竞品与市场 9、策略与规划 8、方案设计 7、文档输出 5、协作沟通 9、数据与度量 7、商用与增长 7、自我迭代与成长 5）。
+- **适配工具**：**13 种**目标（国产 WorkBuddy · TraeCode CN · Trae · 豆包；国外 Claude Code · Codex · Gemini CLI · Cursor · Windsurf · Kiro · OpenCode · Continue；通用 Cline · Roo Code 等 `.agents/skills`）。
+- **方法资产**：**6 条**核心链路（A-F）、**6 视角**评审、**3 档**严格度（快速过筛 / 标准 / 终审）、**15 个模板 + 15 份样例**、**27 条**行为回归用例、**3 个**单文件 HTML 报告模板、**92 条**提示词（见 [docs/prompt-reference.md](docs/prompt-reference.md)）。
+- **CLI 命令**：`status / install / template / example / doc / flow / deliver / score / asset / eval / manifest / info`。
+- **界面素材**：`docs/screenshots/` 附 **4 张**本机真实 CLI 输出截图（终端外框仅为排版呈现，输出内容未改动）；`docs/demo/` 为单页静态演示；`docs/paid/` 附商业交付说明（md + docx）。
+- **CI / 部署**：`.github/workflows/` 含 `check.yml`（检查）与 `deploy-cf-pages.yml`（官网 / 演示部署到 Cloudflare Pages）。
+- **许可**：MIT（见 [LICENSE](LICENSE)）。
 
-## 76 个模块
+## 为什么选它
 
-<details>
-<summary>点开看清单（十类）</summary>
+- **装一次全都有**：单个 skill 自动扫描本机工具并逐份安装，不用像其他项目那样挑着装九个插件包；覆盖前旧版备份到 `~/.itxinfei-pm-skill-backup/`，装坏可回退。
+- **先读再问、不从头盘问**：手上有访谈、竞品截图、需求清单、数据表或上线计划时，先说明「从这份东西里看到三件事」，用户纠正一句就继续；材料不够会直接报缺什么，不拿通用话术糊。
+- **给产出打分而非重写**：对已有 PRD / 竞品 / 复盘等按五项 0-3 分评分，扣分挂原文引用，有一项 0 分直接判不能发；能发就说能发，最多两条加分项。
+- **只报分歧、不报流水账**：六视角评审把两个视角判断相反的地方单独拎出来，聚焦会上真正要吵的决策点，而不是十几条泛泛的「建议完善异常流程」。
+- **中文原生、贴近国内研发节奏**：按双周迭代、需求评审会、老板一句话要东西等场景编写，不是英文资料的翻译搬运。
+- **产出可直接交付**：三个内联样式 HTML 报告模板（汇报 / 评审 / 打分），双击可看、可直接打印成 PDF；`deliver feishu` 可转成飞书可导入稿并挑出会变形的表格与标题层级。
+- **机器可读与可回归**：`manifest.json` 导出 76 个模块的 id / 分类 / 定义，`score all` 用 27 条用例做回归，同一批输出跑两次分数一致。
 
-| 类 | 数量 | 模块 |
-|---|---|---|
-| 需求发现与优先级 | 8 | RICE · MoSCoW · Kano · Impact-Effort · JTBD · Working Backwards · 需求澄清 5 问 · 访谈解析 |
-| 用户调研 | 11 | 用户分层 · 问卷设计 · 深度访谈 · 可用性测试 · A/B 测试 · NPS/CSAT/CES · 焦点小组 · 日记研究 · 卡片分类 · 反馈聚类 · 行为数据分析 |
-| 竞品与市场 | 9 | 机会解决方案树 · 竞品分析 · 市场空白 · 切换动力 · TAM/SAM/SOM · 竞品功能拆解 · 产品定位 · 战略三件套 · 厂商调研 |
-| 策略与规划 | 8 | 产品愿景 · 项目立项流程 · OKR · 路线图 · Sprint 规划 · 赌注评估 · 商业模式画布 · 北极星指标 |
-| 方案设计 | 7 | 产品架构 · User Story · 用户旅程地图 · 思维导图 · 故事板 · 画图实操指南 · Excalidraw 输出 |
-| 文档输出 | 5 | PRD · 业务案例一页纸 · 发布说明 · 功能规格说明 · 需求评审准备 |
-| 协作沟通 | 9 | 会议纪要 · 干系人地图 · Pre-mortem · 风险与延期沟通 · 问题追踪与升级 · 销售赋能 · 增长飞轮 · 用户画像 · 和开发对齐 |
-| 数据与度量 | 7 | 数据分析 · 指标层级 · HEART · AI 产品度量 · RICE 复盘 · PMF · 延迟成本 |
-| 商用与增长 | 7 | 定价策略 · AARRR · RARRA · 单位经济模型 · GTM · 客户成功 · 项目复盘 |
-| 自我迭代与成长 | 5 | 反馈学习 · 个人案例库 · 成长追踪 · 错误复盘 · 提示词自我优化 |
+## 界面预览
 
-每个模块的适用场景见 [能力清单](docs/capability.md)，配套提问见 [提示词库](docs/prompt-reference.md)（92 条），各阶段该练什么见 [成长路线](docs/growth-path.md)。
-
-</details>
-
----
-
-## 模板和样例
-
-模板给骨架，样例给标准。十五份样例都写了"这份为什么算合格"，照着对照自己那份。
-
-| 样例 | 是什么 |
-|---|---|
-| `example review` | 六角色评审报告：2 阻断 / 4 重要 / 3 建议 / 6 可以不改 |
-| `example okr` | 季度 OKR：为什么不用结果指标当 KR，写了不做什么 |
-| `example roadmap` | 季度路线图：优先级算法、砍掉的三个、剩余工时怎么留 |
-| `example persona` | B 端画像：写他一天怎么过和被谁考核，不写性格爱好 |
-| `example gtm` | 小工具上市：定价理由、渠道排序、止损线 |
-| `example grade` | 给 PRD 打分：五项分数、扣分挂原文、两处必须补 |
-| `example prd` | PRD 全文：从问题定义到埋点 |
-| `example rice` | RICE 排序：算分过程和砍单名单 |
-| `example competitor` | 竞品分析：对比表 + 跟不跟的结论 |
-| `example discovery` | 访谈综合：原声、聚类、机会点 |
-| `example strategy` | 战略一页纸 |
-| `example launch` | 上线计划 |
-| `example metrics` | 指标树 |
-| `example premortem` | 事前验尸 |
-| `example mindmap` | 思维导图 |
-
----
-
-## 目录
-
-```
-skill-source/   system-prompt.md（核心）+ manifest.json + triggers.md
-docs/           能力清单 · 92 条提示词 · 工作流 · 工具速查 · 同类盘点 · 成长路线 · FAQ
-templates/      15 个模板         examples/   15 份样例
-assets/         3 个 HTML 报告     evals/      27 条回归用例
-```
-
----
-
-## 它做不到什么
-
-- **不给数字结论**。市场多大、能涨几个点，自己算。它给算法和拆解方式。
-- **不替你做决策**。给依据和风险清单，拍板的是你。
-- **不保证输出对**。AI 可能拿着错的前提给出很合理的答案。涉及钱、法务、安全必须人工复核。
-- **不懂你的公司**。组织政治、历史包袱它不知道。方案落不了地，先想想是不是这些原因。
-- **不写生产代码**。能画原型、能给接口约定，写不了代码。
-- **不覆盖**：定价落地、投放策略、算法选型、特定行业合规、B 端复杂销售链路。
-
----
-
-## 关于作者
-
-**心飞为你飞**（itxinfei），产品和技术都干过，现在既写 PRD 也写代码。这套 skill 是自己干活时一点点攒出来的，不是照着教程搭的。
-
-- GitHub：[github.com/itxinfei](https://github.com/itxinfei)
-- Gitee：[gitee.com/itxinfei](https://gitee.com/itxinfei)
-
----
+本项目是命令行 AI Skill（npm 包），**没有图形界面**；以下为 2026-12-15 在本机实际运行 `bin/index.js` 的真实输出，终端外框仅为排版呈现，输出内容未改动：
 
 <div align="center">
-
-MIT License · itxinfei（心飞为你飞）
-
-[Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [官网](https://itxinfei-pm-skill.pages.dev/) · [在线演示](https://itxinfei-pm-skill.pages.dev/demo/) · [Issues](https://github.com/itxinfei/itxinfei-pm-skill/issues)
-
-</div>
-
-## 界面截图
-
-> 本项目是命令行 AI Skill（npm 包），没有图形界面；以下为 2026-12-15 在本机实际运行 `bin/index.js` 的真实输出，终端外框仅为排版呈现，输出内容未改动。
-
-<div align="center">
-<img src="docs/screenshots/cli-help.png" alt="终端实测 · CLI 命令总览（node bin/index.js --help）" width="100%">
+<img src="docs/screenshots/cli-help.png" alt="终端实测 · CLI 命令总览" width="100%">
 </div>
 
 <p align="center"><sub>终端实测 · CLI 命令总览（node bin/index.js --help）</sub></p>
 
 <div align="center">
-<img src="docs/screenshots/cli-info.png" alt="终端实测 · Skill 元信息（node bin/index.js info）" width="100%">
+<img src="docs/screenshots/cli-info.png" alt="终端实测 · Skill 元信息" width="100%">
 </div>
 
 <p align="center"><sub>终端实测 · Skill 元信息（node bin/index.js info）</sub></p>
 
 <div align="center">
-<img src="docs/screenshots/cli-template.png" alt="终端实测 · PRD 模板（node bin/index.js template prd）" width="100%">
+<img src="docs/screenshots/cli-template.png" alt="终端实测 · PRD 模板" width="100%">
 </div>
 
 <p align="center"><sub>终端实测 · PRD 模板（node bin/index.js template prd）</sub></p>
 
 <div align="center">
-<img src="docs/screenshots/cli-eval.png" alt="终端实测 · 行为回归用例列表（node bin/index.js eval）" width="100%">
+<img src="docs/screenshots/cli-eval.png" alt="终端实测 · 行为回归用例列表" width="100%">
 </div>
 
 <p align="center"><sub>终端实测 · 行为回归用例列表（node bin/index.js eval）</sub></p>
 
-## License
+在线静态演示（访问码 `itxinfei`）：[Cloudflare 在线演示](https://itxinfei-pm-skill.pages.dev/demo/)。
 
-本项目基于 MIT 开源协议发布，详见 [LICENSE](LICENSE)。
+## 系统架构
 
-## 联系
+项目由「核心提示词 + 内容资产 + CLI 安装器 + 文档站点」四部分组成，无后端服务、无数据库。
 
-技术问题、bug 反馈、合作与闭源商用授权，都可以直接找我：
+```text
+itxinfei-pm-skill/
+├── package.json · package-lock.json · .nvmrc     npm 包定义（bin: itxinfei-pm-skill → bin/index.js，Node 24.16.0）
+├── bin/index.js                                    CLI 入口（status/install/template/example/doc/flow/deliver/score/asset/eval/manifest/info）
+├── skill-source/
+│   ├── system-prompt.md                           核心系统提示词（可直接粘贴进任意 AI）
+│   ├── manifest.json                              76 个模块的机器可读清单（id/分类/定义）
+│   └── triggers.md                                 触发词与分诊规则
+├── docs/                                          能力清单、92 条提示词、工作流、工具速查、FAQ、同类盘点、成长路线、打分与交付说明
+├── templates/                                     15 个模板（PRD / OKR / 路线图 / 画像 / GTM 等）
+├── examples/                                       15 份样例（每份末尾写明「为什么算合格」）
+├── assets/                                        3 个单文件 HTML 报告模板（report / review / grade）
+├── evals/                                          27 条行为回归用例
+├── scripts/                                       check.js 等检查 / 打包脚本
+├── install.ps1 · install.sh                       Windows / macOS·Linux 一键安装脚本
+├── manifest.json                                  包级清单（id/name/version/author/repo/license/totalModules）
+├── docs/demo/ · docs/screenshots/ · docs/brand/ · docs/paid/ · docs/site/
+└── .github/workflows/                              check.yml + deploy-cf-pages.yml
+```
 
+- **安装机制**：`install` 扫描本机已安装的 AI 工具目录，把 `skill-source/` 与配套资产逐份拷贝到各工具的 skill 目录；覆盖前把旧版备份到 `~/.itxinfei-pm-skill-backup/<旧版本>/`，安装后用 `status` 核对每个位置的版本。
+- **运行机制**：AI 工具加载 `system-prompt.md` 后按触发词与分诊规则工作；CLI 负责取模板 / 样例、查文档、跑回归、导出 HTML 报告与机器清单，不依赖常驻服务。
+- **演示部署**：`docs/site/` 与 `docs/demo/` 为纯静态站，由 `deploy-cf-pages.yml` 部署到 Cloudflare Pages；本项目不提供 GitHub Pages 站点。
+
+## 技术栈
+
+| 类别 | 选型 / 说明 |
+| --- | --- |
+| 运行时 | Node.js（`.nvmrc` 锁定 **24.16.0**）、npm；CLI 入口 `bin/index.js` |
+| 分发形态 | npm 全局包 / `npx` 单次运行 / zip 发行包 / 一键脚本 / 粘贴系统提示词 |
+| 内容资产 | Markdown（提示词、模板、样例、文档）、JSON（manifest）、内联样式 HTML（报告模板） |
+| 适配目标 | 13 种 AI 工具：国产 4 + 国外 8 + 通用 `.agents/skills`（详见「快速启动」） |
+| 质量保障 | 27 条行为回归用例（`npm test` / `itxinfei-pm-skill eval`）、`scripts/check.js` |
+| 演示与部署 | Cloudflare Pages（官网 + 静态演示）、GitHub Actions（check.yml / deploy-cf-pages.yml） |
+| 许可 | MIT（见 [LICENSE](LICENSE)） |
+
+> 说明：本仓不是 Java / 前端应用，没有 Maven / Vite 构建；`npm run check` 与 `npm test` 主要做包结构与回归检查，具体以 `package.json` scripts 为准。
+
+## 快速启动
+
+### 1. 安装（任选一种）
+
+```bash
+# 方式一：全局安装并初始化（推荐）
+npm install -g itxinfei-pm-skill
+itxinfei-pm-skill install
+
+# 方式二：不全局安装，用 npx 跑一次
+npx itxinfei-pm-skill install
+```
+
+其他安装方式：
+
+| 方式 | 命令 / 操作 |
+| --- | --- |
+| Windows PowerShell | `irm https://gitee.com/itxinfei/itxinfei-pm-skill/raw/master/install.ps1 | iex` |
+| macOS / Linux | `curl -fsSL https://gitee.com/itxinfei/itxinfei-pm-skill/raw/master/install.sh | bash` |
+| 发行包 | 下载 [最新 zip](https://github.com/itxinfei/itxinfei-pm-skill/releases/latest)，解压后 `node bin/index.js install` |
+| 什么都不装 | 把 [skill-source/system-prompt.md](skill-source/system-prompt.md) 粘进任意 AI 的系统提示词 |
+
+脚本会自动扫描本机已安装的工具，有几个装几个：
+
+- **国产**：WorkBuddy · TraeCode CN · Trae · 豆包；
+- **国外**：Claude Code · Codex · Gemini CLI · Cursor · Windsurf · Kiro · OpenCode · Continue；
+- **通用**：Cline · Roo Code 等 `.agents/skills` 目录。
+
+### 2. 确认安装版本
+
+```bash
+itxinfei-pm-skill status
+```
+
+每个位置都显示 `1.2.7 最新` 才算装对；若显示 `1.0.1 → 1.2.7 要更新`，说明仍是旧 prompt（旧版不会自动更新），再跑一次 `install`。覆盖前旧版会备份到 `~/.itxinfei-pm-skill-backup/1.0.1/`。
+
+### 3. 常用命令
+
+| 命令 | 作用 |
+| --- | --- |
+| `itxinfei-pm-skill status` | 查看每个 AI 工具中安装的版本 |
+| `itxinfei-pm-skill install` | 安装到本机检测到的所有 AI 工具（覆盖前备份） |
+| `itxinfei-pm-skill template prd` | 取模板（15 个） |
+| `itxinfei-pm-skill example grade` | 看样例（15 份，含「为什么算合格」） |
+| `itxinfei-pm-skill doc prompt` | 查文档（能力 / 提示词 / 工作流 / FAQ / 工具 / 盘点 / 交付 / 链路 / 打分） |
+| `itxinfei-pm-skill flow "一句话需求"` | 一次产出需求体检卡、PRD 骨架、飞书导入稿 |
+| `itxinfei-pm-skill deliver feishu 你的.md` | 转成飞书可导入稿，挑出会变形的表格 / 跳级标题 / 三层列表 |
+| `itxinfei-pm-skill score all 输出目录` | 27 条用例打分，同一批输出跑两次分数一致 |
+| `itxinfei-pm-skill asset report` | 导出 HTML 报告（report / review / grade） |
+| `itxinfei-pm-skill eval` | 查看 27 条行为回归用例（带 id 看单条） |
+| `itxinfei-pm-skill manifest` | 导出机器可读清单 |
+| `itxinfei-pm-skill info` | 查看版本与已装工具 |
+
+平时也可以直接说人话，例如「这份 PRD 打个分，能不能进评审」「用 RICE 排一下这几个需求，再用 MoSCoW 砍 MVP」。
+
+### 4. 在线演示
+
+访问 [Cloudflare 官网](https://itxinfei-pm-skill.pages.dev/) 或 [在线演示](https://itxinfei-pm-skill.pages.dev/demo/)，输入访问码 `itxinfei` 查看静态页面；CLI 真实输出以本机安装后运行为准。
+
+## 文档与资源
+
+- [项目官网（Cloudflare Pages）](https://itxinfei-pm-skill.pages.dev/) · [在线演示](https://itxinfei-pm-skill.pages.dev/demo/)
+- [docs/capability.md](docs/capability.md)：76 个模块能力清单；[docs/prompt-reference.md](docs/prompt-reference.md)：92 条提示词库。
+- [docs/workflow-guide.md](docs/workflow-guide.md)：工作流；[docs/tools.md](docs/tools.md)：工具速查；[docs/faq.md](docs/faq.md)：常见问题。
+- [docs/awesome-pm-skills.md](docs/awesome-pm-skills.md)：同类 PM Skill 盘点；[docs/growth-path.md](docs/growth-path.md)：成长路线；[docs/score.md](docs/score.md)：打分标准；[docs/flow.md](docs/flow.md)、[docs/deliver.md](docs/deliver.md)。
+- [docs/screenshots/](docs/screenshots/)：4 张 CLI 实测截图；[docs/paid/商业交付说明-pm-skill.md](docs/paid/商业交付说明-pm-skill.md) · [Word 版](docs/paid/商业交付说明-pm-skill.docx)。
+- [README.en.md](README.en.md)：English README；[CHANGELOG.md](CHANGELOG.md)：版本变更。
+- 工程规范：[CONTRIBUTING.md](CONTRIBUTING.md)、[AGENTS.md](AGENTS.md)、[CLAUDE.md](CLAUDE.md)、[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)、[SECURITY.md](SECURITY.md)。
+- 仓库：[Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [npm](https://www.npmjs.com/package/itxinfei-pm-skill) · [Releases](https://github.com/itxinfei/itxinfei-pm-skill/releases)。
+
+## 边界与限制
+
+- **不给数字结论**：市场规模、转化率、定价涨幅等需要用户自行计算，Skill 提供算法与拆解方式，不凭空给数。
+- **不替你做决策**：它给依据、风险清单与可选方案，最终拍板由人完成；涉及钱、法务、安全的内容必须人工复核。
+- **不保证输出正确**：AI 可能基于错误前提给出看似合理的答案；产出的 PRD、评审、数据结论与 HTML 报告须经人工核对后再用于评审或上线。
+- **不懂你的公司上下文**：组织政治、历史包袱、内部系统与真实数据它并不知道，方案落不了地时应先排查这些因素。
+- **不写生产代码**：可画原型、给接口约定与伪代码，但不替代工程实现与测试。
+- **覆盖范围有限**：不覆盖定价落地执行、投放策略、算法选型、特定行业合规与 B 端复杂销售链路；这些场景需专业团队介入。
+- **安装与更新机制**：旧版 prompt 不会自动更新，需重新执行 `install`；安装脚本会扫描本机工具，企业环境请先审阅脚本与 `package.json` 后再执行。
+- **演示站为静态 mock**：`docs/demo/` 仅展示页面形态，不执行 CLI、不连接 AI 服务。
+- **无 SLA 承诺**：项目按 MIT 协议「原样」提供，不附带可用性、准确性或适配保证；第三方 AI 工具的兼容性以其官方版本为准。
+
+## 开源版与商业交付
+
+- 本仓以 **MIT** 协议开源（见 [LICENSE](LICENSE)），可自由使用、修改与商用。
+- 若需要在开源版基础上提供**企业内部分发、定制模块 / 模板、团队培训、AI 工具接入或私有化交付**，可参考商业交付说明：
+  - [在线查看说明](docs/paid/商业交付说明-pm-skill.md)　·　[下载 Word 版](docs/paid/商业交付说明-pm-skill.docx)
+  - 咨询与报价：[itxinfei@gmail.com](mailto:itxinfei@gmail.com)
+
+## 授权与联系
+
+- 开源协议：[MIT](LICENSE)。
+- 作者：心飞为你飞（itxinfei）。
 - 邮箱：[itxinfei@gmail.com](mailto:itxinfei@gmail.com)
 - QQ：747011882 · QQ 群：[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)
-- 微信公众号：心飞为你飞 · 扫码关注
-  <img src="docs/心飞为你飞.jpg" alt="心飞为你飞 公众号二维码" width="160">
 - Gitee：[gitee.com/itxinfei](https://gitee.com/itxinfei) · GitHub：[github.com/itxinfei](https://github.com/itxinfei)
+- 微信公众号「心飞为你飞」：
 
-## 商业交付说明
+<p align="center"><img src="docs/心飞为你飞.jpg" alt="心飞为你飞公众号" width="160"/></p>
 
-本仓以 Apache-2.0 协议开源，可自由修改与商用。本仓不属于可上线业务系统，交付形态与定价方式见说明：
+## 常见问题（FAQ）
 
-- [在线查看说明](docs/paid/商业交付说明-pm-skill.md)　|　[下载 Word 版](docs/paid/商业交付说明-pm-skill.docx)
-- 咨询：itxinfei@gmail.com
+**1. 安装后怎么确认是最新版？**
+运行 `itxinfei-pm-skill status`，每个 AI 工具位置都显示 `1.2.7 最新` 即安装成功；若显示 `1.0.1 → 1.2.7 要更新`，重新执行 `itxinfei-pm-skill install`（旧版不会自动更新）。
+
+**2. 全局安装和 npx 有什么区别？**
+`npm install -g` 后可直接使用 `itxinfei-pm-skill` 命令；`npx itxinfei-pm-skill install` 适合不全局安装、临时运行一次的场景，二者安装的 skill 内容一致。
+
+**3. 支持哪些 AI 工具？**
+国产 WorkBuddy、TraeCode CN、Trae、豆包；国外 Claude Code、Codex、Gemini CLI、Cursor、Windsurf、Kiro、OpenCode、Continue；以及通用 `.agents/skills` 目录（Cline、Roo Code 等）。脚本只安装检测到的工具，有几个装几个。
+
+**4. 不想安装到 AI 工具里，可以怎么用？**
+把 [skill-source/system-prompt.md](skill-source/system-prompt.md) 的内容粘贴到任意 AI 的系统提示词中即可使用核心能力；模板、样例与 HTML 报告仍可从仓库或 npm 包中获取。
+
+**5. 安装前的旧版本会被覆盖丢失吗？**
+覆盖前旧版会备份到 `~/.itxinfei-pm-skill-backup/<旧版本号>/`，需要回退时可从该目录恢复；建议安装前确认当前版本与备份目录。
+
+**6. 输出不准或不符合公司实际怎么办？**
+Skill 提供方法、模板与评审框架，不掌握公司内部上下文与真实数据；请补充材料、人工复核结论，涉及钱、法务、安全的内容务必由专业人员确认。
+
+**7. 和其他热门 PM Skill 有什么差异？**
+盘点见 [docs/awesome-pm-skills.md](docs/awesome-pm-skills.md)。本项目强在「装一次全工具可用」「对着已有材料给判断与打分」「中文原生 + HTML 报告 + 回归用例」；模块数与样例数未必超过做了两年的头部项目，选型时可对照实际场景。
+
+**8. 如何参与贡献或验证改动？**
+提交前阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [AGENTS.md](AGENTS.md)；修改 skill 内容后运行 `npm test`（27 条回归用例）与 `npm run check`，确保不破坏既有行为。
+
+## 参与贡献
+
+欢迎提交 Issue 与 Pull Request。提交前请阅读：
+
+- [CONTRIBUTING.md](CONTRIBUTING.md)：贡献流程与提交规范；
+- [AGENTS.md](AGENTS.md)：仓库结构与协作约定；
+- [CLAUDE.md](CLAUDE.md)：AI 协作约定；
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)：行为准则；
+- [SECURITY.md](SECURITY.md)：安全问题披露；
+- [README.en.md](README.en.md)：English README。
+
+所有仓库主分支统一为 `master`；提交邮箱使用 `itxinfei@gmail.com`。修改提示词、模板或 CLI 后请运行 `npm test`（27 条回归用例）与 `npm run check`，并避免提交 `node_modules/`、`dist/`、打包 zip 等构建产物；涉及安装脚本与命令行为的改动请在 Windows / macOS 分别说明验证情况。
