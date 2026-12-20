@@ -2,6 +2,12 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [1.2.8] - 2026-12-20
+
+### 修：GitHub Pages 部署下统计信标未加载
+
+官网托管在 GitHub Pages 时，Cloudflare Web Analytics 的信标脚本没有注入，访问统计缺失；本次修复后 GitHub Pages 与 Cloudflare Pages 两端统计口径一致。
+
 ## [1.2.7] - 2026-11-21
 
 ### 加：`status`，装完先验证装的是哪一版
