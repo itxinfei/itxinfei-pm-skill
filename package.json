@@ -48,8 +48,8 @@
   },
   "homepage": "https://github.com/itxinfei/itxinfei-pm-skill#readme",
   "dependencies": {
-    "archiver": "^7.0.1",
-    "commander": "^12.1.0"
+    "archiver": "7.0.1",
+    "commander": "12.1.0"
   },
   "engines": {
     "node": ">=24.16.0",
