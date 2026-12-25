@@ -38,7 +38,7 @@
     "itxinfei"
   ],
   "author": "itxinfei",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/itxinfei/itxinfei-pm-skill.git"

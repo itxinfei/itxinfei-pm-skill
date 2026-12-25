@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>76 个模块装进一个 skill，装一次，13 种 AI 工具都能用</b><br/>
-  需求发现 · 用户调研 · 竞品市场 · 策略规划 · 方案设计 · 文档输出 · 协作沟通 · 数据度量 · 商用增长 · 自我成长 · 中文原生 · MIT
+  需求发现 · 用户调研 · 竞品市场 · 策略规划 · 方案设计 · 文档输出 · 协作沟通 · 数据度量 · 商用增长 · 自我成长 · 中文原生 · Apache-2.0
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
 
-<p align="center"><sub>本项目是命令行 AI Skill（npm 包），没有图形界面；在线演示为静态页面、入口访问码 <code>itxinfei</code>。当前版本 <code>1.2.7</code>，基于 MIT 协议开源。</sub></p>
+<p align="center"><sub>本项目是命令行 AI Skill（npm 包），没有图形界面；在线演示为静态页面、入口访问码 <code>itxinfei</code>。当前版本 <code>1.2.7</code>，基于 Apache-2.0 协议开源。</sub></p>
 
 ---
 
@@ -48,7 +48,7 @@ itxinfei-pm-skill 是一个**产品经理干活用的中文 AI 助手 Skill**：
 | 形态 | npm 包（`itxinfei-pm-skill`，bin 入口 `bin/index.js`）+ 可粘贴的 `system-prompt.md` |
 | 内容规模 | 76 个模块（十类）、13 种 AI 工具适配、6 条链路、6 视角评审、15 模板 + 15 样例、27 条回归用例、3 个 HTML 报告 |
 | 运行方式 | `npm install -g` 后 `itxinfei-pm-skill install`，或 `npx` 单次运行，或下载 zip / 粘贴系统提示词 |
-| 开源 | MIT（见 [LICENSE](LICENSE)） |
+| 开源 | Apache-2.0（见 [LICENSE](LICENSE)） |
 
 > **它解决的痛点**：材料散在各处、每次从头盘问 → 先读再问；产出质量没标准、能不能发靠感觉 → 六视角评审 + 0-3 分打分，0 分否决；一种工具一套插件包、装不全 → 单个 skill 一键装 13 种工具。
 
@@ -69,7 +69,7 @@ itxinfei-pm-skill 是一个**产品经理干活用的中文 AI 助手 Skill**：
 - **CLI 命令**：`status / install / template / example / doc / flow / deliver / score / asset / eval / manifest / info`。
 - **界面素材**：`docs/screenshots/` 附 **4 张**本机真实 CLI 输出截图（终端外框仅为排版呈现，输出内容未改动）；`docs/demo/` 为单页静态演示；`docs/paid/` 附商业交付说明（md + docx）。
 - **CI / 部署**：`.github/workflows/` 含 `check.yml`（检查）与 `deploy-cf-pages.yml`（官网 / 演示部署到 Cloudflare Pages）。
-- **许可**：MIT（见 [LICENSE](LICENSE)）。
+- **许可**：Apache-2.0（见 [LICENSE](LICENSE)）。
 
 ## 为什么选它
 
@@ -149,7 +149,7 @@ itxinfei-pm-skill/
 | 适配目标 | 13 种 AI 工具：国产 4 + 国外 8 + 通用 `.agents/skills`（详见「快速启动」） |
 | 质量保障 | 27 条行为回归用例（`npm test` / `itxinfei-pm-skill eval`）、`scripts/check.js` |
 | 演示与部署 | Cloudflare Pages（官网 + 静态演示）、GitHub Actions（check.yml / deploy-cf-pages.yml） |
-| 许可 | MIT（见 [LICENSE](LICENSE)） |
+| 许可 | Apache-2.0（见 [LICENSE](LICENSE)） |
 
 > 说明：本仓不是 Java / 前端应用，没有 Maven / Vite 构建；`npm run check` 与 `npm test` 主要做包结构与回归检查，具体以 `package.json` scripts 为准。
 
@@ -233,18 +233,18 @@ itxinfei-pm-skill status
 - **覆盖范围有限**：不覆盖定价落地执行、投放策略、算法选型、特定行业合规与 B 端复杂销售链路；这些场景需专业团队介入。
 - **安装与更新机制**：旧版 prompt 不会自动更新，需重新执行 `install`；安装脚本会扫描本机工具，企业环境请先审阅脚本与 `package.json` 后再执行。
 - **演示站为静态 mock**：`docs/demo/` 仅展示页面形态，不执行 CLI、不连接 AI 服务。
-- **无 SLA 承诺**：项目按 MIT 协议「原样」提供，不附带可用性、准确性或适配保证；第三方 AI 工具的兼容性以其官方版本为准。
+- **无 SLA 承诺**：项目按 Apache-2.0 协议「原样」提供，不附带可用性、准确性或适配保证；第三方 AI 工具的兼容性以其官方版本为准。
 
 ## 开源版与商业交付
 
-- 本仓以 **MIT** 协议开源（见 [LICENSE](LICENSE)），可自由使用、修改与商用。
+- 本仓以 **Apache-2.0** 协议开源（见 [LICENSE](LICENSE)），可自由使用、修改与商用。
 - 若需要在开源版基础上提供**企业内部分发、定制模块 / 模板、团队培训、AI 工具接入或私有化交付**，可参考商业交付说明：
   - [在线查看说明](docs/paid/商业交付说明-pm-skill.md)　·　[下载 Word 版](docs/paid/商业交付说明-pm-skill.docx)
   - 咨询与报价：[itxinfei@gmail.com](mailto:itxinfei@gmail.com)
 
 ## 授权与联系
 
-- 开源协议：[MIT](LICENSE)。
+- 开源协议：[Apache-2.0](LICENSE)。
 - 作者：心飞为你飞（itxinfei）。
 - 邮箱：[itxinfei@gmail.com](mailto:itxinfei@gmail.com)
 - QQ：747011882 · QQ 群：[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)
