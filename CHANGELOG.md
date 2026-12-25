@@ -2,6 +2,20 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [1.2.9] - 2026-12-25
+
+### 文档与维护
+
+- docs: 英文 README 徽章与页脚同步为 Apache-2.0
+- chore(license): 协议由 MIT 调整为 Apache-2.0
+- chore: 补齐开源协作基建（CODEOWNERS / dependabot / 行为准则）
+- docs(readme): 开头点明克隆后跑不起来是正常的，避免重复提问
+- style: 字体栈统一 Noto Sans SC 优先，清理商业字体声明
+- style: 全站字体改用免费可商用的思源黑体（Noto Sans SC），清除商业字体声明
+- chore: 同步 lockfile（依赖去 ^/~ 钉版后）
+- chore: 前端依赖去 ^/~，钉精确版本
+
+
 ## [1.2.8] - 2026-12-20
 
 ### 修：GitHub Pages 部署下统计信标未加载
