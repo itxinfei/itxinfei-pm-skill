@@ -14,7 +14,7 @@ Bring what you already have. It reads before it asks, then grades your output: s
 
 [![npm](https://img.shields.io/npm/v/itxinfei-pm-skill.svg?style=flat-square)](https://www.npmjs.com/package/itxinfei-pm-skill)
 [![Release](https://img.shields.io/github/v/release/itxinfei/itxinfei-pm-skill?style=flat-square&label=Release)](https://github.com/itxinfei/itxinfei-pm-skill/releases)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg?style=flat-square)](LICENSE)
 [![Author](https://img.shields.io/badge/Author-itxinfei%20%E5%BF%83%E9%A3%9E%E4%B8%BA%E4%BD%A0%E9%A3%9E-orange.svg?style=flat-square)](https://github.com/itxinfei)
 [![Stars](https://img.shields.io/github/stars/itxinfei/itxinfei-pm-skill?style=flat-square&color=yellow)](https://github.com/itxinfei/itxinfei-pm-skill/stargazers)
 
@@ -344,7 +344,7 @@ assets/         3 HTML reports      evals/      27 regression cases
 
 <div align="center">
 
-MIT License · itxinfei (心飞为你飞)
+Apache-2.0 License · itxinfei (心飞为你飞)
 
 [GitHub](https://github.com/itxinfei/itxinfei-pm-skill) · [Gitee](https://gitee.com/itxinfei/itxinfei-pm-skill) · [Issues](https://github.com/itxinfei/itxinfei-pm-skill/issues)
 
